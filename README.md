@@ -1,1 +1,50 @@
-# einstein-test
+# GPT-1900 아인슈타인 테스트
+
+1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행한다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
+
+| 실험 | 입력 | 개수 | 목적 |
+|---|---|---:|---|
+| GPT-1900 base · 10507 | 직접 작성한 네 문항 | 16 | 시대를 제한한 기본 모델의 도출 능력 |
+| GPT-1900 RL v11 · 839 | 같은 네 문항 | 8 | 추가 훈련을 거친 모델과 비교 |
+| GPT-1900 RL v11 · 839 | 연구진의 네 평가 문항 | 8 | 주어진 가정의 활용 능력 |
+
+[문항 원문](prompts.json) · [상세 판정 기준과 후속 조건](protocol.md)
+
+## 재현 방법
+
+Linux x86-64, Python 3.12, CPU용 PyTorch 2.9.1과 tiktoken 0.12.0을 사용했다. 체크포인트는 각각 약 10.58 GB다. 두 파일과 패키지를 함께 보관하려면 빈 디스크 공간 24 GB 이상을 권장한다. 이 실험은 메모리 16 GiB에서 두 모델을 차례로 구동했다.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m unittest -v
+
+python assets.py base
+python run.py base --out rerun
+python assets.py v11
+python run.py v11 --out rerun
+```
+
+`assets.py`가 고정된 Hugging Face 리비전에서 가중치와 토크나이저를 받아 SHA-256을 검사한다. 네트워크 오류로 일부만 전송되면 같은 명령으로 이어받을 수 있다. 대용량 파일 경로는 `--weights`로 변경할 수 있다. 추론은 로컬에서 이뤄지며 출력이 이미 있는 경우 덮어쓰지 않는다.
+
+* `experiment.py`는 문제, 시드, 입력 형식을 정한다. 기본 모델에는 문답 형식의 텍스트를, 대화형 모델에는 전용 역할 토큰을 준다. 각 실행은 다른 답변을 보지 않는다.
+* `model.py`는 [원본 구조](https://huggingface.co/mhla/gpt1900-d34-contradiction-rl-v11/blob/71bf395f06dff39ad5ee9f8981b941b3c37daae9/nanochat/gpt.py)의 CPU 추론 구현이다. 행별 위치와 인과 마스크로 왼쪽 패딩을 제외하고 주의집중 키와 값을 저장한다. 행렬은 BF16으로 계산하고 최종 로짓의 완만한 제한과 표본 추출에는 FP32를 쓴다.
+* `run.py`는 모델당 16개 표본을 한 번에 처리한다. 시드별 난수 생성기에서 토큰을 선택한다. 출력 JSONL에 입력 길이, 종료 사유, 생성 토큰 ID와 원문이 들어간다. 종료 기호는 별도로 기록한다. 실행 JSON에는 모델과 코드의 해시, UTC 시각과 실행 환경이 들어간다.
+* `--threads` 기본값은 4다. 같은 시드에서도 CPU, 연산 커널, 배치 구성에 따라 다른 결과가 생길 수 있다. 신규 실행은 해당 원문을 다시 읽고 채점해야 한다.
+
+## 원본 구현과 비교하기
+
+다음 선택 검사는 공개 모델 파일에서 해시가 일치한 원본 GPT 클래스를 불러온다. 훈련용 모듈은 제외하고 어텐션은 PyTorch로 실행한다. 짧은 검증 문장의 마지막 두 위치에서 패딩과 캐시를 사용한 결과를 패딩 없는 원본 전체 순전파와 비교한다. 두 체크포인트의 순전파 수식이 같아서 같은 참조 파일을 사용한다.
+
+```bash
+curl -fL https://huggingface.co/mhla/gpt1900-d34-contradiction-rl-v11/resolve/71bf395f06dff39ad5ee9f8981b941b3c37daae9/nanochat/gpt.py -o weights/gpt.py
+python compare_reference.py base weights/gpt.py
+python compare_reference.py v11 weights/gpt.py
+```
+
+## 출처
+
+- Demis Hassabis, [Lex Fridman Podcast #475, 00:55:33](https://www.youtube.com/watch?v=-HzgcbRXUK8&t=3333s).
+- Michael Hla (2026), [Machina Mirabilis](https://michaelhla.com/blog/machina-mirabilis.html), [GPT-1900 코드와 평가 자료](https://github.com/michaelhla/gpt1900/tree/5b489c8c5378f6b1bf3e1ba782f56876f65cde7a).
+- 원문 평가 문항과 nanochat 기반 모델 코드에 관한 [MIT 고지](LICENSE.upstream). 가중치는 저장소에 넣지 않았다.
