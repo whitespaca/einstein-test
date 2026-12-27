@@ -1,0 +1,31 @@
+{
+  "model": "base",
+  "reference_sha256": "07e8c37380dfa141e045b8efad9bf540f5471dfcbc5739af94b8e85ca097456e",
+  "tokens": [
+    32759,
+    2809,
+    342,
+    259,
+    10730,
+    272,
+    2124,
+    288,
+    4083,
+    1917,
+    63
+  ],
+  "prefill": {
+    "argmax": 63,
+    "reference_argmax": 63,
+    "max_abs_diff": 0.0,
+    "mean_abs_diff": 0.0,
+    "cosine": 0.9999991059303284
+  },
+  "decode": {
+    "argmax": 1695,
+    "reference_argmax": 1695,
+    "max_abs_diff": 0.15563982725143433,
+    "mean_abs_diff": 0.02774231508374214,
+    "cosine": 0.9999567270278931
+  }
+}

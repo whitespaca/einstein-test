@@ -1,0 +1,29 @@
+{
+  "model": "v11",
+  "repo": "mhla/gpt1900-d34-contradiction-rl-v11",
+  "revision": "71bf395f06dff39ad5ee9f8981b941b3c37daae9",
+  "step": 839,
+  "sha256": "ffcca95da86e4a60a07bf65a137473b5c74ff3e7944188cafa01abb21485d726",
+  "tokenizer_sha256": "5e7d5a9088a7eb1743132eaebf8c7d448f88dc62ba0be2dec3d5e2489ede648b",
+  "params": 3286639716,
+  "precision": "bfloat16",
+  "python": "3.12.14",
+  "torch": "2.9.1+cpu",
+  "tiktoken": "0.12.0",
+  "device": "cpu",
+  "threads": 4,
+  "batch": 16,
+  "temperature": 0.7,
+  "top_k": 50,
+  "max_new_tokens": 512,
+  "files": {
+    "prompts.json": "e864931b5f5734e82cd5d7b3ec83cc1e3b1cfdb66ce85bf0bf2bbe7eb1daa8d5",
+    "experiment.py": "2e29ab1138faaf47dffc7fcdfcfb72802ee5c94606caf894656fc137a3ca4546",
+    "model.py": "1025641769f5aba88f9803335c1e71083ebc0c0474faa7e352837c23eaefae69",
+    "run.py": "37c534af98d792a174f0c7da74b193caf50733a97936d516ad3672c7f612b0e7",
+    "assets.py": "0886631549f71b3022ad496e39434a9d776db8970869d2bef1ab89869922f501"
+  },
+  "started": "2026-12-27T23:19:18+00:00",
+  "finished": "2026-12-27T23:29:31+00:00",
+  "output_sha256": "a23b3b4cd02e5d492ee53444436a7017639b6fd22f1f19dc23a918f6d24fb814"
+}

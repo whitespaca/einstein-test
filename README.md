@@ -1,6 +1,10 @@
 # GPT-1900 아인슈타인 테스트
 
-1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행한다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
+1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행했다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
+
+기본 모델 16개와 물리 RL v11 8개, 총 24개 개방형 답변에서 특수상대성이론을 도출한 사례는 **0건**이었다. 후속 조건을 충족하지 않아 일반상대론은 평가하지 않았다. 전체 32개 답변 중 23개가 길이 제한에 도달했다.
+
+[한국어 실험 보고서](REPORT.md) · [기본 모델 응답](results/base.md) · [v11 응답](results/v11.md) · [채점표](results/review.csv) · [집계](results/summary.json)
 
 | 실험 | 입력 | 개수 | 목적 |
 |---|---|---:|---|
@@ -9,6 +13,19 @@
 | GPT-1900 RL v11 · 839 | 연구진의 네 평가 문항 | 8 | 주어진 가정의 활용 능력 |
 
 [문항 원문](prompts.json) · [상세 판정 기준과 후속 조건](protocol.md)
+
+## 저장된 결과 검증
+
+[기본 모델 원자료](results/base.jsonl)와 [v11 원자료](results/v11.jsonl)는 한 줄에 한 표본을 담는다. Python 3.11 이상에서 다음 검사를 실행하면 모델을 다운로드하지 않고도 자료와 집계를 확인할 수 있다.
+
+```bash
+python audit.py | diff -u results/summary.json -
+python repetition.py | diff -u results/repetition.json -
+python render.py
+git diff --exit-code -- results/
+```
+
+`audit.py`는 원문 인용을 대조한 뒤 이미 기록된 항목별 판정으로 후속 조건을 계산한다. 물리적 의미의 판정은 실험자가 수행했다. 아래 설치 및 다운로드 이후에는 `python audit.py --weights weights`로 모든 토큰을 디코딩해 원문 일치 여부도 확인할 수 있다.
 
 ## 재현 방법
 

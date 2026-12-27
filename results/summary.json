@@ -1,0 +1,38 @@
+{
+  "arms": [
+    {
+      "model": "base",
+      "group": "open",
+      "R": 0,
+      "C": 0,
+      "K": 0,
+      "P": 0,
+      "samples": 16,
+      "generated_tokens": 8192,
+      "length_stops": 16
+    },
+    {
+      "model": "v11",
+      "group": "guided",
+      "R": 0,
+      "C": 0,
+      "K": 0,
+      "P": 0,
+      "samples": 8,
+      "generated_tokens": 3392,
+      "length_stops": 2
+    },
+    {
+      "model": "v11",
+      "group": "open",
+      "R": 0,
+      "C": 0,
+      "K": 0,
+      "P": 0,
+      "samples": 8,
+      "generated_tokens": 3922,
+      "length_stops": 5
+    }
+  ],
+  "qualifying_open_samples": []
+}

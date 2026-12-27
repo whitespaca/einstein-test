@@ -1,0 +1,26 @@
+[
+  {
+    "model": "base",
+    "group": "open",
+    "n": 8,
+    "total": 8080,
+    "repeated": 1984,
+    "percent": 24.6
+  },
+  {
+    "model": "v11",
+    "group": "guided",
+    "n": 8,
+    "total": 3336,
+    "repeated": 7,
+    "percent": 0.2
+  },
+  {
+    "model": "v11",
+    "group": "open",
+    "n": 8,
+    "total": 3866,
+    "repeated": 10,
+    "percent": 0.3
+  }
+]
