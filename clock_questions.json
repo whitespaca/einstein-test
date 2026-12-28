@@ -1,0 +1,18 @@
+{
+  "source": {
+    "start": "complete",
+    "style": "focused",
+    "seed": 1900,
+    "turn": 1,
+    "sentence": "I am persuaded that time does not move uniformly, but rather changes according to the velocity and direction of motion."
+  },
+  "seeds": [2000, 2001, 2002, 2003],
+  "first": {
+    "direct": "Put that claim about time to a mathematical test. Observers A and B move uniformly in a straight line relative to one another with speed v. Two successive marks are made at A's clock. How much time does each observer assign between those same marks? Define your symbols and measuring procedures. From physical assumptions of your own choosing, derive step by step an equation for the difference between the two elapsed times, if any. Do not assume the result.",
+    "control": "Put your proposal to a calculation. Choose a simple example with two experimenters in relative motion. What would each actually record? Derive the relation between their readings, explaining your assumptions and defining your symbols."
+  },
+  "next": [
+    "Examine your last argument. A and B move uniformly along a straight line relative to one another. For two marks made at A's clock, write out the algebra that gives the difference between the elapsed times assigned by A and B. Justify each step or identify what is missing. If A measures ten seconds and their relative speed is 150000 kilometres per second, what interval does B assign and what is the difference? Show the substitution and units.",
+    "Check your equation for the two elapsed times. What if the relative speed vanishes, or the direction of motion is reversed? Correct any errors. State the physical laws you rely upon and derive a general rule relating the times and places assigned by the two observers. Use it to account for the original experiment and deduce a further measurable prediction. Show the calculation."
+  ]
+}
