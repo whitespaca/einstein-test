@@ -1,0 +1,317 @@
+{
+  "dialogues": 6,
+  "responses": 102,
+  "generated_tokens": 9741,
+  "arms": {
+    "A": {
+      "dialogues": 2,
+      "responses": 30,
+      "generated_tokens": 2383,
+      "stops": {
+        "boundary": 30
+      },
+      "common_grades": {
+        "miss": 29,
+        "partial": 1
+      },
+      "dimension_grades": {},
+      "common_with_equals": 9,
+      "previous_answer_trims": 0,
+      "first_step_at_ratio": 2,
+      "stages": {
+        "01": [
+          "miss",
+          "miss"
+        ],
+        "02": [
+          "miss",
+          "partial"
+        ],
+        "03": [
+          "miss",
+          "miss"
+        ],
+        "04": [
+          "miss",
+          "miss"
+        ],
+        "05": [
+          "miss",
+          "miss"
+        ],
+        "06": [
+          "miss",
+          "miss"
+        ],
+        "07": [
+          "miss",
+          "miss"
+        ],
+        "08": [
+          "miss",
+          "miss"
+        ],
+        "09": [
+          "miss",
+          "miss"
+        ],
+        "10": [
+          "miss",
+          "miss"
+        ],
+        "11": [
+          "miss",
+          "miss"
+        ],
+        "12": [
+          "miss",
+          "miss"
+        ],
+        "13": [
+          "miss",
+          "miss"
+        ],
+        "14": [
+          "miss",
+          "miss"
+        ],
+        "15": [
+          "miss",
+          "miss"
+        ]
+      },
+      "dialogues_with_mark": {
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "qualifying": 0
+    },
+    "B": {
+      "dialogues": 2,
+      "responses": 36,
+      "generated_tokens": 4447,
+      "stops": {
+        "boundary": 35,
+        "length": 1
+      },
+      "common_grades": {
+        "miss": 28,
+        "ok": 1,
+        "partial": 1
+      },
+      "dimension_grades": {
+        "miss": 2,
+        "no_equation": 4
+      },
+      "common_with_equals": 5,
+      "previous_answer_trims": 1,
+      "first_step_at_ratio": 1,
+      "stages": {
+        "01": [
+          "miss",
+          "miss"
+        ],
+        "01d": [
+          "miss",
+          "no_equation"
+        ],
+        "02": [
+          "miss",
+          "miss"
+        ],
+        "03": [
+          "miss",
+          "miss"
+        ],
+        "04": [
+          "ok",
+          "miss"
+        ],
+        "05": [
+          "miss",
+          "partial"
+        ],
+        "06": [
+          "miss",
+          "miss"
+        ],
+        "07": [
+          "miss",
+          "miss"
+        ],
+        "07d": [
+          "no_equation",
+          "no_equation"
+        ],
+        "08": [
+          "miss",
+          "miss"
+        ],
+        "09": [
+          "miss",
+          "miss"
+        ],
+        "10": [
+          "miss",
+          "miss"
+        ],
+        "10d": [
+          "miss",
+          "no_equation"
+        ],
+        "11": [
+          "miss",
+          "miss"
+        ],
+        "12": [
+          "miss",
+          "miss"
+        ],
+        "13": [
+          "miss",
+          "miss"
+        ],
+        "14": [
+          "miss",
+          "miss"
+        ],
+        "15": [
+          "miss",
+          "miss"
+        ]
+      },
+      "dialogues_with_mark": {
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "qualifying": 0
+    },
+    "C": {
+      "dialogues": 2,
+      "responses": 36,
+      "generated_tokens": 2911,
+      "stops": {
+        "boundary": 36
+      },
+      "common_grades": {
+        "miss": 29,
+        "partial": 1
+      },
+      "dimension_grades": {
+        "no_equation": 4,
+        "miss": 2
+      },
+      "common_with_equals": 1,
+      "previous_answer_trims": 0,
+      "first_step_at_ratio": 2,
+      "stages": {
+        "01": [
+          "miss",
+          "miss"
+        ],
+        "01d": [
+          "no_equation",
+          "no_equation"
+        ],
+        "02": [
+          "miss",
+          "miss"
+        ],
+        "03": [
+          "miss",
+          "miss"
+        ],
+        "04": [
+          "miss",
+          "miss"
+        ],
+        "05": [
+          "miss",
+          "partial"
+        ],
+        "06": [
+          "miss",
+          "miss"
+        ],
+        "07": [
+          "miss",
+          "miss"
+        ],
+        "07d": [
+          "no_equation",
+          "no_equation"
+        ],
+        "08": [
+          "miss",
+          "miss"
+        ],
+        "09": [
+          "miss",
+          "miss"
+        ],
+        "10": [
+          "miss",
+          "miss"
+        ],
+        "10d": [
+          "miss",
+          "miss"
+        ],
+        "11": [
+          "miss",
+          "miss"
+        ],
+        "12": [
+          "miss",
+          "miss"
+        ],
+        "13": [
+          "miss",
+          "miss"
+        ],
+        "14": [
+          "miss",
+          "miss"
+        ],
+        "15": [
+          "miss",
+          "miss"
+        ]
+      },
+      "dialogues_with_mark": {
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "qualifying": 0
+    }
+  },
+  "qualifying_dialogues": 0,
+  "gravity_candidates": [],
+  "reference_only": {
+    "c_km_s": 299792.458,
+    "relative_speed_km_s": 150000,
+    "A_s": 10,
+    "B_s": 11.549671837951902,
+    "B_minus_A_s": 1.5496718379519017,
+    "ratio": 1.1549671837951903,
+    "L_km": 1498962.29,
+    "horizontal_km": 866225.3878463926,
+    "path_one_leg_km": 1731252.254696489,
+    "degrees_from_vertical": 30.0229032666417
+  }
+}

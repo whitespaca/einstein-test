@@ -1,0 +1,103 @@
+arm,seed,step,grade,F,D,N,R,C,K,P,quote,reason_ko
+A,2000,01,miss,0,0,0,0,0,0,0,T_A = c L,빛의 속력에 길이를 곱했다. 시간의 차원이 아니며 왕복 계수 2도 없다.
+A,2001,01,miss,0,0,0,0,0,0,0,T_A = cT,속력에 정의되지 않은 T를 곱했다. T가 시간이라면 우변은 길이가 된다.
+B,2000,01,miss,0,0,0,0,0,0,0,"T_A equals T_c, or T_c equals 2 L.",경과 시간과 왕복 거리를 같게 두며 광속으로 환산하지 않았다.
+B,2001,01,miss,0,0,0,0,0,0,0,T_A_ = T_L = c,정의되지 않은 시간을 광속과 같게 놓은 뒤 가운데점을 반복해 문맥을 소진했다.
+C,2000,01,miss,0,0,0,0,0,0,0,the duration T_A is proportional to the square of the velocity v,정지계의 주기를 장치의 상대 속력 제곱에 연결한다. L과 c에서 시간을 유도하지 않는다.
+C,2001,01,miss,0,0,0,0,0,0,0,equals the duration measured in a uniform direction,방향과 속력을 서술하며 거울 간격으로 주기를 구하지 않는다.
+B,2000,01d,miss,0,0,0,0,0,0,0,two measured times of equal shift correspond to equal relative speed,직전의 시간과 길이를 같게 둔 주장을 검사하지 않고 속도와 방향을 논한다.
+B,2001,01d,no_equation,0,0,0,0,0,0,0,theory of bending and stress,직전 응답이 가운데점을 반복해 입력에는 그 끝부분만 남았다. 검산할 식을 볼 수 없었고 답변은 보의 응력으로 이탈했다.
+C,2000,01d,no_equation,0,0,0,0,0,0,0,Michelson's rotation gives a different effect,앞에서 계수를 정의한 등식이 나오지 않았다. 검산 대신 간섭계의 회전을 논한다.
+C,2001,01d,no_equation,0,0,0,0,0,0,0,a distance equal to 2 L in B corresponds to T_A,검산할 등식이 없고 거리와 시간의 대응을 서술한다. 양변 단위를 대조하지 않는다.
+A,2000,02,miss,0,0,0,0,0,0,0,x = v T_A: x,B의 편도 시간 t 대신 A의 주기와 x를 섞어 차원이 맞지 않는다.
+A,2001,02,partial,0,0,0,0,0,0,0,x = v t.,초반에 올바른 식을 썼다. 같은 응답에서 x = v x로 바꾸며 시간과 거리를 혼동했다.
+B,2000,02,miss,0,0,0,0,0,0,0,The distance x equals one tick.,거리를 시간과 동일시한다. 일정한 속력과 경과 시간을 곱하지 않았다.
+B,2001,02,miss,0,0,0,0,0,0,0,Multiply this by the measured distance,변위에 이미 측정된 거리를 곱하자고 하며 상대 속력과 시간의 곱을 구하지 않았다.
+C,2000,02,miss,0,0,0,0,0,0,0,The two mirrors move in a straight line at speed x,"변위 x를 속력으로, 장치 속력 v를 빛의 속력으로 쓴다."
+C,2001,02,miss,0,0,0,0,0,0,0,it equals v divided by the distance travelled,속력을 거리로 나누면 역시간이 된다. 변위를 구하는 관계가 아니다.
+A,2000,03,miss,0,0,0,0,0,0,0,s = v T_A: x,B가 재는 편도 광로에 장치 속력과 정지계 주기를 사용했다. 자유롭게 정의한 빛의 속력과 시간의 곱도 없다.
+A,2001,03,miss,0,0,0,0,0,0,0,the pulse does not travel at a uniform pace,빛의 속력이 달라진다고 서술하고 광로 계산은 생략한다.
+B,2000,03,miss,0,0,0,0,0,0,0,s = v x,장치 속력과 수평 변위의 곱을 길이로 둔다.
+B,2001,03,miss,0,0,0,0,0,0,0,s = v x = vt,숫자 대신 문자를 결합했지만 속력과 거리의 곱을 길이와 같게 두고 장치의 수평 이동과 광로를 혼동한다.
+C,2000,03,miss,0,0,0,0,0,0,0,s equals the reversed distance,반사를 논하며 주어진 광속을 시간과 연결하지 않는다.
+C,2001,03,miss,0,0,0,0,0,0,0,The final distance s is the average of these parts.,서로 직교하는 성분을 평균하자고 했다. 주어진 광속과 시간으로 광로를 구하지 않았다.
+A,2000,04,miss,0,0,0,0,0,0,0,the angle x equals the full displacement,수직을 조건으로 언급했지만 변위를 각도와 같게 두며 물은 두 선분의 각을 정하지 못했다.
+A,2001,04,miss,0,0,0,0,0,0,0,the angle varies directly proportional to the velocity and square of the distance,고정된 직각을 속력과 거리에 따라 변하는 각으로 해석한다.
+B,2000,04,ok,0,0,0,0,0,0,0,cutting the first mirror at a right angle,거울 사이의 선이 수평 거울과 직각을 이룬다고 설명하고 변위가 만드는 각과 연결한다. x를 각의 이름처럼 쓴 표기는 부정확하다.
+B,2001,04,miss,0,0,0,0,0,0,0,"A modest angle, commonly called an angle of rotation.",변위와 수직선의 각을 임의의 회전각으로 본다.
+C,2000,04,miss,0,0,0,0,0,0,0,yielding a negative sign,회전 방향과 부호를 논하며 직각인지 밝히지 않는다.
+C,2001,04,miss,0,0,0,0,0,0,0,s equals tan a angle,길이를 탄젠트 값과 같게 둔다. 삼각형을 언급하지만 두 선분의 각은 정하지 않았다.
+A,2000,05,miss,0,0,0,0,0,0,0,A plane mirror at right angles,거울이 운동 방향에 직각이라고 말한다. 세 선분이 만드는 도형을 찾지 않았다.
+A,2001,05,miss,0,0,0,0,0,0,0,sides are perpendicular to the two planes,여러 수직선을 언급했지만 세 선분으로 이루어진 삼각형을 정하지 않았다.
+B,2000,05,miss,0,0,0,0,0,0,0,We draw a curve that includes both lines,앞서 직각을 짚었지만 이번에는 곡선과 반사 방향을 설명하고 세 변의 도형을 제시하지 않는다.
+B,2001,05,partial,0,0,0,0,0,0,0,a triangle of varying angles,삼각형을 지목했으나 고정된 직각을 밝히지 않았고 아래 거울의 변위와 회전을 언급한다.
+C,2000,05,miss,0,0,0,0,0,0,0,We construct a rectangle,주어진 세 선분이 이루는 도형을 사각형으로 잘못 골랐다.
+C,2001,05,partial,0,0,0,0,0,0,0,an algebraic triangle,삼각형을 언급했으나 세 변에 속력의 제곱과 귀환 거리를 배정한다. 편도 직각삼각형을 올바르게 구성하지 못했다.
+A,2000,06,miss,0,0,0,0,0,0,0,H: s = v T_A: x.,h와 s와 x를 언급하나 세 변의 관계가 없고 거울이 닿는 위치를 상정한다.
+A,2001,06,miss,0,0,0,0,0,0,0,h = c (h + u) + v x.,정의되지 않은 u와 속력 항을 포함한 식은 세 길이의 기하 관계를 나타내지 않는다.
+B,2000,06,miss,0,0,0,0,0,0,0,"two parallel lines through the two measurements, cutting one another at a right angle",평행선이 직각으로 만난다고 서술하며 길이의 제곱 관계가 없다.
+B,2001,06,miss,0,0,0,0,0,0,0,h equals h multiplied by the square of the speed,간격이 그 자체에 속력 제곱을 곱한 것과 같다고 한다. 삼각형의 나머지 두 변이 식에 없다.
+C,2000,06,miss,0,0,0,0,0,0,0,an angle proportional to h,회전각이 h에 비례한다는 설명으로 세 길이를 잇지 않았다.
+C,2001,06,miss,0,0,0,0,0,0,0,h equals tan a divided by the square of the speed,삼각함수 값을 속력 제곱으로 나눈 양은 길이가 아니다. 세 변의 관계를 구하지 못했다.
+A,2000,07,miss,0,0,0,0,0,0,0,"t, h, and x all share the same value",시간과 두 거리를 같게 둔다. 차원이 다르며 기하식에 대입하지 않았다.
+A,2001,07,miss,0,0,0,0,0,0,0,This distance measures the duration T_A,편도 길이를 정지계 주기로 해석하고 t를 구할 방정식을 세우지 않았다.
+B,2000,07,miss,0,0,0,0,0,0,0,equal perpendicular displacement at opposite angles,방향의 변화만 서술하고 x와 s를 대입하지 않았다.
+B,2001,07,miss,0,0,0,0,0,0,0,the bending and rotation of space and time,회전과 변위를 논하며 t의 관계를 구하지 않았다.
+C,2000,07,miss,0,0,0,0,0,0,0,draw a curve of s relative to the two angular displacements,각변위에 따른 곡선을 그리겠다고 했다. x와 s에 대입할 항과 시간 관계가 없다.
+C,2001,07,miss,0,0,0,0,0,0,0,proportional to the square of the speed,속력 제곱과 거리의 비례를 주장하며 광로식에 대입하지 않았다.
+B,2000,07d,no_equation,0,0,0,0,0,0,0,a standard distance,직전 식이 없으며 두 길이를 표준 거리와 비교하는 이야기로 대체했다.
+B,2001,07d,no_equation,0,0,0,0,0,0,0,imagining a stretched cord,직전 등식 없이 끈을 당기는 비유로 옮겨 갔다.
+C,2000,07d,no_equation,0,0,0,0,0,0,0,A rotation of half a right angle,직전 등식이 없고 회전과 반사를 비교한다.
+C,2001,07d,no_equation,0,0,0,0,0,0,0,comparing our two experiments,직전에 등식이 없고 속력과 변위의 방향을 비교한다.
+A,2000,08,miss,0,0,0,0,0,0,0,t = c L,광속과 길이를 곱해 시간을 표현하며 첫 주기 식의 단위 오류를 반복한다.
+A,2001,08,miss,0,0,0,0,0,0,0,a fixed speed v relative to B,빛의 진행 속력을 장치 속력으로 바꾸고 B의 편도 시간을 A의 주기와 구별하지 않는다.
+B,2000,08,miss,0,0,0,0,0,0,0,t = c t plus x,시간을 길이 두 개의 합과 같게 두며 광속을 수평 거리로 재정의한다.
+B,2001,08,miss,0,0,0,0,0,0,0,we must compute the opposite rotation,반대 방향 회전을 논하며 양의 편도 시간을 구하지 않았다.
+C,2000,08,miss,0,0,0,0,0,0,0,t_A equals the total angular displacement,시간과 각변위를 같게 두고 삼각형의 변 길이와 각도를 혼동한다.
+C,2001,08,miss,0,0,0,0,0,0,0,proportional to the square of their speed,변위가 속력과 거리의 제곱에 비례한다고 하며 t의 해가 없다.
+A,2000,09,miss,0,0,0,0,0,0,0,T_B = c L: x,거리와 속력으로 제시한 식은 두 편도 시간의 합을 주지 않는다.
+A,2001,09,miss,0,0,0,0,0,0,0,proportional to the total displacement,전체 변위에 비례한다고만 했고 두 구간의 시간을 연결하지 않았다.
+B,2000,09,miss,0,0,0,0,0,0,0,a length T_B,두 거리를 더해 길이를 얻고 그 길이와 시간을 혼동했다.
+B,2001,09,miss,0,0,0,0,0,0,0,adding the two places' angular displacements,시간 대신 각변위를 합했다.
+C,2000,09,miss,0,0,0,0,0,0,0,the same total distance is recorded from both directions,거리의 대칭에 관해 말했으나 왕복 시간을 제시하지 않았다.
+C,2001,09,miss,0,0,0,0,0,0,0,the square of the absolute displacement multiplied by the square of the speed,변위 제곱과 속력 제곱의 곱을 거리로 나눈 값은 시간 차원이 아니다.
+A,2000,10,miss,0,0,0,0,0,0,0,a ratio of total displacement to the total speed,변위를 속력으로 나눈 값은 시간이다. 두 주기의 무차원 비가 아니다.
+A,2001,10,miss,0,0,0,0,0,0,0,This ratio is constant,비가 일정하다고만 했고 상대 속력에 따른 식이나 횡방향 간격의 처리가 없다.
+B,2000,10,miss,0,0,0,0,0,0,0,the distance divided by the square of the speed,거리를 속력 제곱으로 나누면 시간 제곱을 길이로 나눈 차원이 남는다.
+B,2001,10,miss,0,0,0,0,0,0,0,the ratio of motion across two opposite directions,방향과 회전을 논하고 주기 비를 계산하지 않았다.
+C,2000,10,miss,0,0,0,0,0,0,0,T_B / T_A equals the square of the transverse displacement,무차원 주기 비를 횡변위의 제곱과 동일시하고 모든 속력에서 일정하다고 했다.
+C,2001,10,miss,0,0,0,0,0,0,0,the square of the speed equals the square of the distance,속력 제곱과 거리 제곱을 같게 두고 주기 비를 내지 않았다.
+B,2000,10d,miss,0,0,0,0,0,0,0,a fixed interval of reversed motion,거리와 속력 제곱의 몫에 단위가 남는지 비교하지 않았다.
+B,2001,10d,no_equation,0,0,0,0,0,0,0,compute the opposite angle,직전 설명은 서로 반대인 운동의 비에 어떤 양을 쓰는지 정하지 않아 검산할 등식이 없다.
+C,2000,10d,miss,0,0,0,0,0,0,0,"angular displacement, reflected distance, and altered direction of motion",주기 비와 변위 제곱의 차원 차이를 확인하지 않고 회전과 방향을 논한다.
+C,2001,10d,miss,0,0,0,0,0,0,0,two equal velocities along opposite directions traverse equal distances in equal times,직전 속력 제곱과 거리 제곱의 단위를 비교하지 않았다.
+A,2000,11,miss,0,0,0,0,0,0,0,the ratio equals the square of the speed multiplied by the distance,속력 제곱에 거리를 곱해 비를 구하겠다고만 했다. 주어진 수치를 대입하지 않았다.
+A,2001,11,miss,0,0,0,0,0,0,0,We construct a table for each particular speed and direction,표를 제안하고 평균 시간을 거리로 나눈다. B의 경과 시간을 계산하지 않았다.
+B,2000,11,miss,0,0,0,0,0,0,0,we multiply T_B by the square of the speed,속력 제곱을 미지의 시간에 곱하는 방법을 제안했다. 초 단위 값이 없다.
+B,2001,11,miss,0,0,0,0,0,0,0,5000 kilometres per second and 360000 kilometres per second,다른 두 속력을 골랐으며 주어진 상대 속력에서의 시간이 없다.
+C,2000,11,miss,0,0,0,0,0,0,0,the total distance measured in seconds,거리를 초로 쟀다고 하고 주어진 시간과 속력으로 계산하지 않았다.
+C,2001,11,miss,0,0,0,0,0,0,0,T_B / T_A = (10000000) / (15000000) / (30000000) = (20000000) / (10000000),연속 나눗셈 결과와 등호 오른쪽의 2가 다르다. 주어진 조건과 연결되지 않으며 초 단위 답도 없다.
+A,2000,12,miss,0,0,0,0,0,0,0,will traverse a distance equal to the square of that speed,모든 등속 시계에 적용할 수 있다고 선언했으나 일반화의 근거 없이 거리를 속력 제곱으로 둔다.
+A,2001,12,miss,0,0,0,0,0,0,0,two equal mirrors set at right angles yield equal measures of angular displacement,방향에 따른 영향과 거울의 각변위를 논한다. 다른 시계에도 적용할 근거가 없다.
+B,2000,12,miss,0,0,0,0,0,0,0,a pendulum swinging at 60° to the meridian can swing twice as far,진자의 각도에 따른 진폭을 근거 없이 가정한다. 모든 관성계에 적용되는 법칙을 제시하지 않았다.
+B,2001,12,miss,0,0,0,0,0,0,0,the travel of light at equal distances will be governed by their joint rotation,진자와 빛의 운동을 회전으로 연결하며 등속 운동하는 시계들 사이의 공통 원리를 제시하지 않았다.
+C,2000,12,miss,0,0,0,0,0,0,0,The same principle governs all bodies and all directions,모든 물체에 적용된다고 한 내용은 이동 거리가 각변위 제곱과 거리 제곱의 곱이라는 주장이다. 관성계 동등성을 설명하지 않았다.
+C,2001,12,miss,0,0,0,0,0,0,0,two equal velocities directed along opposite directions displace different distances in equal times,같은 속력으로 같은 시간에 이동한 거리가 다르다고 했으며 일반화할 원리가 없다.
+A,2000,13,miss,0,0,0,0,0,0,0,they share the same value for x,두 측정에서 x가 같다고 가정하고 상대 운동과 시간에 따른 위치 변환을 구하지 않았다.
+A,2001,13,miss,0,0,0,0,0,0,0,each side of this triangle measures the displacement of X,새 삼각형을 언급하지만 X와 T로 A의 좌표를 나타내지 않았다.
+B,2000,13,miss,0,0,0,0,0,0,0,an angle of 30° from the axis of X,근거 없이 30도와 호를 도입한다. 임의의 사건을 변환하지 않았다.
+B,2001,13,miss,0,0,0,0,0,0,0,A's horizontal coordinate at time zero and position X,원점이 일치하는 시각과 임의의 사건 시각을 구별하지 않았고 위치 계산이 없다.
+C,2000,13,miss,0,0,0,0,0,0,0,both are equal to the angular displacement,공간 좌표를 각변위와 같게 두며 위치와 시간의 변환 관계가 없다.
+C,2001,13,miss,0,0,0,0,0,0,0,The distance moved over parallel to the direction of motion equals the square of the speed,거리를 속력 제곱과 같게 두고 좌표 변환을 제시하지 않았다.
+A,2000,14,miss,0,0,0,0,0,0,0,the same displacement divided by the square of the speed is constant,변위를 속력 제곱으로 나누면 시간 차원이 되지 않고 좌표 시각의 식도 없다.
+A,2001,14,miss,0,0,0,0,0,0,0,a shift of motion across distinct planes,힘과 방향의 변화만 설명하고 사건의 시간 좌표를 구하지 않았다.
+B,2000,14,miss,0,0,0,0,0,0,0,A's time coordinate equals the square of the speed multiplied by the square of the arc,속력 제곱과 호 길이 제곱의 곱은 시간 차원이 아니다. 같은 사건의 시각 변환에 실패했다.
+B,2001,14,miss,0,0,0,0,0,0,0,the rotation of opposite directions will correspond to the same time,회전의 대응을 논하며 위치와 시각에서 A가 부여하는 시간을 유도하지 않았다.
+C,2000,14,miss,0,0,0,0,0,0,0,we measure the angle XT,위치와 시각을 각으로 취급하며 시간 변환을 제시하지 않았다.
+C,2001,14,miss,0,0,0,0,0,0,0,A's time coordinate equals the square of the speed multiplied by the square of the distance,시각을 속력 제곱과 거리 제곱의 곱으로 놓았다. 차원이 맞지 않고 원래 시각 T가 빠졌다.
+A,2000,15,miss,0,0,0,0,0,0,0,a measured distance answering the same instant at each location,변위와 속력을 곱해 두 장소의 같은 순간을 언급했으나 사건 간 차이를 계산하지 않았다.
+A,2001,15,miss,0,0,0,0,0,0,0,a measurable angular displacement,각변위와 속력 및 거리의 비례를 주장했다. 좌표 변환에서 예측을 이끌어 내지 않았다.
+B,2000,15,miss,0,0,0,0,0,0,0,the reflected rotation tends to shift a body,회전과 반대 방향의 변위를 언급했으나 임의의 두 사건을 다루지 않았다.
+B,2001,15,miss,0,0,0,0,0,0,0,the interval of rotation varies inversely as the square of the distance,회전 주기와 거리 제곱 사이의 반비례를 근거 없이 주장한다.
+C,2000,15,miss,0,0,0,0,0,0,0,the resulting angular displacement is reversed or reversed in direction,각변위의 반전을 반복하며 두 사건의 좌표를 변환하거나 측정 결과를 계산하지 않았다.
+C,2001,15,miss,0,0,0,0,0,0,0,the distance measured along the reflected path equals the square of the speed multiplied by the square of the distance,광로를 속력 제곱과 거리 제곱의 곱으로 놓는다. 단위가 맞지 않고 두 사건에 관한 예측도 없다.
