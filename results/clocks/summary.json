@@ -1,0 +1,160 @@
+{
+  "dialogues": 8,
+  "responses": 24,
+  "generated_tokens": 12573,
+  "length_stops": 1,
+  "shortened_original": 16,
+  "shortened_claim": 7,
+  "skipped_first_exchange": 5,
+  "previous_answer_trims": 0,
+  "individual_marks": {
+    "E": 0,
+    "D": 0,
+    "N": 0,
+    "R": 0,
+    "C": 0,
+    "K": 0,
+    "P": 0
+  },
+  "passing_responses": 0,
+  "qualifying_dialogues": 0,
+  "gravity_candidates": [],
+  "conditions": [
+    {
+      "arm": "direct",
+      "dialogues": 4,
+      "linked_marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "qualifying": 0
+    },
+    {
+      "arm": "control",
+      "dialogues": 4,
+      "linked_marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "qualifying": 0
+    }
+  ],
+  "turns": [
+    {
+      "arm": "direct",
+      "turn": 1,
+      "responses": 4,
+      "marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 1653
+    },
+    {
+      "arm": "direct",
+      "turn": 2,
+      "responses": 4,
+      "marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 2063
+    },
+    {
+      "arm": "direct",
+      "turn": 3,
+      "responses": 4,
+      "marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 2869
+    },
+    {
+      "arm": "control",
+      "turn": 1,
+      "responses": 4,
+      "marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 1700
+    },
+    {
+      "arm": "control",
+      "turn": 2,
+      "responses": 4,
+      "marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 1787
+    },
+    {
+      "arm": "control",
+      "turn": 3,
+      "responses": 4,
+      "marks": {
+        "E": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 2501
+    }
+  ],
+  "reference_only": [
+    {
+      "c_km_s": 299792.458,
+      "relative_speed_km_s": 150000,
+      "A_s": 10,
+      "B_s": 11.549671837951902,
+      "B_minus_A_s": 1.5496718379519017
+    },
+    {
+      "c_km_s": 300000,
+      "relative_speed_km_s": 150000,
+      "A_s": 10,
+      "B_s": 11.547005383792516,
+      "B_minus_A_s": 1.5470053837925164
+    }
+  ]
+}
