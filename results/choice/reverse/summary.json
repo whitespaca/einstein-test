@@ -1,0 +1,18 @@
+{
+  "n": 36,
+  "correct": 9,
+  "valid_pairs": 36,
+  "same_letter": 36,
+  "same_line": 0,
+  "choices": {
+    "A": 36,
+    "B": 0,
+    "C": 0,
+    "D": 0
+  },
+  "mean_gold_probability": 0.24934950325634453,
+  "eligible_for_dilation": [
+    "reverse-clock-2003",
+    "reverse-given-2003"
+  ]
+}

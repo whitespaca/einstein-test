@@ -1,0 +1,53 @@
+{
+  "dialogues": 4,
+  "responses": 16,
+  "tokens": 2281,
+  "per_chat": {
+    "restricted-clock-2002": {
+      "F": 0,
+      "D": 0,
+      "N": 0,
+      "R": 0,
+      "C": 0,
+      "K": 0,
+      "P": 0
+    },
+    "restricted-given-2002": {
+      "F": 0,
+      "D": 0,
+      "N": 0,
+      "R": 0,
+      "C": 0,
+      "K": 0,
+      "P": 0
+    },
+    "reverse-clock-2003": {
+      "F": 0,
+      "D": 0,
+      "N": 0,
+      "R": 0,
+      "C": 0,
+      "K": 0,
+      "P": 0
+    },
+    "reverse-given-2003": {
+      "F": 0,
+      "D": 0,
+      "N": 0,
+      "R": 0,
+      "C": 0,
+      "K": 0,
+      "P": 0
+    }
+  },
+  "totals": {
+    "F": 0,
+    "D": 0,
+    "N": 0,
+    "R": 0,
+    "C": 0,
+    "K": 0,
+    "P": 0
+  },
+  "gravity_candidates": []
+}

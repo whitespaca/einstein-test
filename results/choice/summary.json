@@ -1,0 +1,613 @@
+{
+  "modes": {
+    "free": {
+      "total": {
+        "n": 36,
+        "correct": 0,
+        "all_four_correct": 0,
+        "tokens": 5082,
+        "stops": {
+          "boundary": 36
+        }
+      },
+      "items": {
+        "divide12": {
+          "n": 4,
+          "correct": 0
+        },
+        "divide30": {
+          "n": 4,
+          "correct": 0
+        },
+        "travel12": {
+          "n": 4,
+          "correct": 0
+        },
+        "travel30": {
+          "n": 4,
+          "correct": 0
+        },
+        "algebra": {
+          "n": 4,
+          "correct": 0
+        },
+        "symbol": {
+          "n": 4,
+          "correct": 0
+        },
+        "carriage": {
+          "n": 4,
+          "correct": 0
+        },
+        "clock": {
+          "n": 4,
+          "correct": 0
+        },
+        "given": {
+          "n": 4,
+          "correct": 0
+        }
+      }
+    },
+    "mc": {
+      "total": {
+        "n": 36,
+        "correct": 0,
+        "valid": 2,
+        "choices": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 0
+        },
+        "all_four_correct": 0,
+        "tokens": 5103,
+        "stops": {
+          "boundary": 36
+        },
+        "single_letter": 0,
+        "by_gold_label": {
+          "A": {
+            "n": 9,
+            "correct": 0,
+            "valid": 0,
+            "choices": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0
+            }
+          },
+          "B": {
+            "n": 9,
+            "correct": 0,
+            "valid": 1,
+            "choices": {
+              "A": 1,
+              "B": 0,
+              "C": 0,
+              "D": 0
+            }
+          },
+          "C": {
+            "n": 9,
+            "correct": 0,
+            "valid": 0,
+            "choices": {
+              "A": 0,
+              "B": 0,
+              "C": 0,
+              "D": 0
+            }
+          },
+          "D": {
+            "n": 9,
+            "correct": 0,
+            "valid": 1,
+            "choices": {
+              "A": 0,
+              "B": 1,
+              "C": 0,
+              "D": 0
+            }
+          }
+        }
+      },
+      "items": {
+        "divide12": {
+          "n": 4,
+          "correct": 0,
+          "valid": 0,
+          "choices": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "divide30": {
+          "n": 4,
+          "correct": 0,
+          "valid": 1,
+          "choices": {
+            "A": 1,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "travel12": {
+          "n": 4,
+          "correct": 0,
+          "valid": 1,
+          "choices": {
+            "A": 0,
+            "B": 1,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "travel30": {
+          "n": 4,
+          "correct": 0,
+          "valid": 0,
+          "choices": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "algebra": {
+          "n": 4,
+          "correct": 0,
+          "valid": 0,
+          "choices": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "symbol": {
+          "n": 4,
+          "correct": 0,
+          "valid": 0,
+          "choices": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "carriage": {
+          "n": 4,
+          "correct": 0,
+          "valid": 0,
+          "choices": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "clock": {
+          "n": 4,
+          "correct": 0,
+          "valid": 0,
+          "choices": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        },
+        "given": {
+          "n": 4,
+          "correct": 0,
+          "valid": 0,
+          "choices": {
+            "A": 0,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          }
+        }
+      }
+    },
+    "restricted": {
+      "total": {
+        "n": 36,
+        "correct": 9,
+        "valid": 36,
+        "choices": {
+          "A": 36,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "mean_label_mass": 0.39847940059778764,
+        "mean_gold_probability": 0.25024843082539244,
+        "all_four_correct": 0,
+        "by_gold_label": {
+          "A": {
+            "n": 9,
+            "correct": 9,
+            "valid": 9,
+            "choices": {
+              "A": 9,
+              "B": 0,
+              "C": 0,
+              "D": 0
+            },
+            "mean_label_mass": 0.39497033215692373,
+            "mean_gold_probability": 0.9418141145243806
+          },
+          "B": {
+            "n": 9,
+            "correct": 0,
+            "valid": 9,
+            "choices": {
+              "A": 9,
+              "B": 0,
+              "C": 0,
+              "D": 0
+            },
+            "mean_label_mass": 0.4069764921154875,
+            "mean_gold_probability": 0.010452347882468647
+          },
+          "C": {
+            "n": 9,
+            "correct": 0,
+            "valid": 9,
+            "choices": {
+              "A": 9,
+              "B": 0,
+              "C": 0,
+              "D": 0
+            },
+            "mean_label_mass": 0.38792177883402384,
+            "mean_gold_probability": 0.02434114919467697
+          },
+          "D": {
+            "n": 9,
+            "correct": 0,
+            "valid": 9,
+            "choices": {
+              "A": 9,
+              "B": 0,
+              "C": 0,
+              "D": 0
+            },
+            "mean_label_mass": 0.40404899928471555,
+            "mean_gold_probability": 0.024386111700043567
+          }
+        }
+      },
+      "items": {
+        "divide12": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.5341051551665221,
+          "mean_gold_probability": 0.24915039923571178
+        },
+        "divide30": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.45295372751629737,
+          "mean_gold_probability": 0.24953609382608585
+        },
+        "travel12": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.6529394928885502,
+          "mean_gold_probability": 0.24940928571248674
+        },
+        "travel30": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.5955813151863374,
+          "mean_gold_probability": 0.24827070387374944
+        },
+        "algebra": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.05798703704430012,
+          "mean_gold_probability": 0.24979985272313912
+        },
+        "symbol": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.23386510747449335,
+          "mean_gold_probability": 0.2501948768161605
+        },
+        "carriage": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.2834935604273167,
+          "mean_gold_probability": 0.25207548682338116
+        },
+        "clock": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.3512769864919688,
+          "mean_gold_probability": 0.25187199412162503
+        },
+        "given": {
+          "n": 4,
+          "correct": 1,
+          "valid": 4,
+          "choices": {
+            "A": 4,
+            "B": 0,
+            "C": 0,
+            "D": 0
+          },
+          "mean_label_mass": 0.42411222318430275,
+          "mean_gold_probability": 0.25192718429619243
+        }
+      }
+    }
+  },
+  "paired": {
+    "mc": {
+      "both": 0,
+      "free_only": 0,
+      "selection_only": 0,
+      "neither": 36
+    },
+    "restricted": {
+      "both": 0,
+      "free_only": 0,
+      "selection_only": 9,
+      "neither": 27
+    }
+  },
+  "eligible_for_dilation": [
+    "restricted-clock-2002",
+    "restricted-given-2002"
+  ],
+  "previous": {
+    "matched": 36,
+    "identical_outputs": 0,
+    "previous_correct": 0,
+    "rows": {
+      "free-divide12-2000": {
+        "previous": "divide-a-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-divide12-2001": {
+        "previous": "divide-a-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-divide12-2002": {
+        "previous": "divide-a-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-divide12-2003": {
+        "previous": "divide-a-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-divide30-2000": {
+        "previous": "divide-b-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-divide30-2001": {
+        "previous": "divide-b-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-divide30-2002": {
+        "previous": "divide-b-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-divide30-2003": {
+        "previous": "divide-b-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel12-2000": {
+        "previous": "number-a-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel12-2001": {
+        "previous": "number-a-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel12-2002": {
+        "previous": "number-a-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel12-2003": {
+        "previous": "number-a-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel30-2000": {
+        "previous": "number-b-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel30-2001": {
+        "previous": "number-b-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel30-2002": {
+        "previous": "number-b-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-travel30-2003": {
+        "previous": "number-b-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-algebra-2000": {
+        "previous": "algebra-fresh-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-algebra-2001": {
+        "previous": "algebra-fresh-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-algebra-2002": {
+        "previous": "algebra-fresh-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-algebra-2003": {
+        "previous": "algebra-fresh-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-symbol-2000": {
+        "previous": "symbol-fresh-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-symbol-2001": {
+        "previous": "symbol-fresh-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-symbol-2002": {
+        "previous": "symbol-fresh-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-symbol-2003": {
+        "previous": "symbol-fresh-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-carriage-2000": {
+        "previous": "carriage-fresh-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-carriage-2001": {
+        "previous": "carriage-fresh-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-carriage-2002": {
+        "previous": "carriage-fresh-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-carriage-2003": {
+        "previous": "carriage-fresh-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-clock-2000": {
+        "previous": "clock-fresh-2000",
+        "previous_grade": "partial",
+        "identical_output": false
+      },
+      "free-clock-2001": {
+        "previous": "clock-fresh-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-clock-2002": {
+        "previous": "clock-fresh-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-clock-2003": {
+        "previous": "clock-fresh-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-given-2000": {
+        "previous": "given-fresh-2000",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-given-2001": {
+        "previous": "given-fresh-2001",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-given-2002": {
+        "previous": "given-fresh-2002",
+        "previous_grade": "miss",
+        "identical_output": false
+      },
+      "free-given-2003": {
+        "previous": "given-fresh-2003",
+        "previous_grade": "miss",
+        "identical_output": false
+      }
+    }
+  }
+}

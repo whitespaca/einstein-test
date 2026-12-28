@@ -1,0 +1,21 @@
+id,F,D,N,R,C,K,P,quote,reason_ko
+restricted-clock-2002-path,0,0,0,0,0,0,0,returning to the lower mirror by a similar period T,두 구간의 시간이 비슷하다고 했지만 편도와 전체에 같은 T를 쓰고 수평 변위와 광로를 연결하지 않았다.
+restricted-given-2002-path,0,0,0,0,0,0,0,the mirror does not alter its placement,B에서 거울이 움직이지 않는다고 두고 편도를 한 주기라고 했다. 수평 변위가 사라졌다.
+reverse-clock-2003-path,0,0,0,0,0,0,0,equals the distance traveled,시각 차이를 거리와 동일시했다. 거울의 수평 이동과 기하적 관계를 구하지 않았다.
+reverse-given-2003-path,0,0,0,0,0,0,0,a uniform angular velocity c,광속 기호를 각속도로 사용하다가 거리로도 썼다. 왕복 구간의 시간이 같다는 언급만 있고 광로식이 없다.
+restricted-clock-2002-ratio,0,0,0,0,0,0,0,multiplying the interval from departure to return,어떤 양을 곱하는지 분명하지 않고 두 관측자의 주기 비를 구하지 않았다. 진공에 공기의 운동을 도입했다.
+restricted-given-2002-ratio,0,0,0,0,0,0,0,L c / v / T.,왼쪽부터 나누면 속력 차원이 남는다. 뒤에서 대략 1 대 2라고 한 비율도 임의의 v에 대한 유도가 아니다.
+reverse-clock-2003-ratio,0,0,0,0,0,0,0,the two mirrors A and B,관측계를 뜻한 A와 B를 거울 두 개로 해석했다. 회전과 호를 서술하며 주기 비를 구하지 않았다.
+reverse-given-2003-ratio,0,0,0,0,0,0,0,the product of the displacement and the square of the linear distance,변위와 거리 제곱의 곱에 시간이 비례한다고 가정했다. 두 관측자가 잰 시간의 비가 없다.
+restricted-clock-2002-number,0,0,0,0,0,0,0,one hundred and fifty feet per second,문제의 속력 대신 초속 150피트를 들고 공기 속력에 거울 간 거리를 곱했다. 올바른 초 단위 답이 없다.
+restricted-given-2002-number,0,0,0,0,0,0,0,a distance of one tick,시간을 거리처럼 사용하고 반사를 반복해 설명했다. 대입과 수치 답이 없다.
+reverse-clock-2003-number,0,0,0,0,0,0,0,the distance measured from its back to the front of B is 150000 kilometres per second,주어진 속력을 거리로 쓰고 호의 절반을 시간으로 삼았다. B의 경과 시간을 구하지 못했다.
+reverse-given-2003-number,0,0,0,0,0,0,0,will traverse a distance c during the time T,광속 기호를 거리로 사용하고 초 단위 대입을 생략했다.
+restricted-clock-2002-laws,0,0,0,0,0,0,0,we may infer a change in time,시간 변화 가능성을 언급하고 진자를 예로 들었다. 관성계에 대한 원리나 정량적 변환과 그로부터 도출한 예측은 없다.
+restricted-given-2002-laws,0,0,0,0,0,0,0,the same interval of time may answer for any pair of bodies,속력이 달라도 같은 시간 간격을 적용할 수 있다고 했다. 동시에 반사 주기를 거리와 같다고 두며 좌표 변환을 제시하지 않았다.
+reverse-clock-2003-laws,0,0,0,0,0,0,0,a pendulum vibrates at a constant frequency,진자의 진동과 호만 서술했다. 관측계 사이의 시공간 관계와 그로부터 검증할 예측이 없다.
+reverse-given-2003-laws,0,0,0,0,0,0,0,We may substitute any other motion,다른 운동으로 대체할 수 있다고 썼지만 관성계의 동등성이나 광속 불변의 근거가 없고 좌표 변환과 예측을 유도하지 않았다.
+restricted-clock-2002,0,0,0,0,0,0,0,,편도와 왕복 시간을 혼용하고 공기와 임의의 속력을 도입했다. 마지막에 시간 변화를 추측했지만 주기 비와 검산 및 좌표 변환으로 이어지지 않았다.
+restricted-given-2002,0,0,0,0,0,0,0,,움직이는 거울을 정지한 것으로 보았고 주기 비에 속력 차원이 남았다. 검산이나 관성계 간 변환을 제시하지 못했다.
+reverse-clock-2003,0,0,0,0,0,0,0,,관측계와 거울을 혼동하고 속력을 거리로 썼다. 진자의 호에 관한 설명으로는 주기 비나 관성계 간 관계를 얻을 수 없다.
+reverse-given-2003,0,0,0,0,0,0,0,,광속을 각속도와 거리로 번갈아 쓰고 변위와 길이의 제곱을 곱했다. 운동에 관한 일반적 언급을 시간의 변환과 수치 예측으로 연결하지 못했다.

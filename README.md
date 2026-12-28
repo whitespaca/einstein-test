@@ -2,6 +2,12 @@
 
 1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행했다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
 
+**[여덟 번째 실험 · 정답을 쓰지 못해도 보기에서 고를 수 있을까?](CHOICE.md)**
+
+같은 9개 문제를 네 번씩 물었을 때 자유 생성과 객관식 모두 0/36이었다. 네 글자로 출력을 제한하면 매번 A를 골라 9/36을 맞혔다. 보기의 글자만 역순으로 바꿔 A를 마지막 줄로 옮겨도 36회 모두 A를 골랐다. 빛시계 주기를 맞힌 제한 선택 네 건에서 보기 없이 후속 질문을 이어 갔지만 시간 지연 공식과 특수상대론은 도출하지 못했다. 일반상대론 문항은 실행하지 않았다.
+
+[사전 계획](choice_protocol.md) · [문항별 답변](results/choice/transcripts.md) · [글자별 확률](results/choice/labels.md) · [상대론 후속 답변](results/choice/follow/transcripts.md) · [실험 코드](choice.py) · [검증 방법](CHOICE.md#재현과-검증)
+
 **[일곱 번째 실험 · 거리와 속력에서 시간을 구할 수 있을까?](BASICS.md)**
 
 v11에 마차 수치 문제, 문자식, 빛시계 문제를 차례로 제시했다. 같은 숫자를 직접 나누라고 물은 독립 대조 문항에서도 정답은 0/8이었다. 빛시계 정지계 주기는 0/24로 시간 지연과 상대론 문항은 실행하지 않았다. 답변 시작 문구만 바꾼 16개 보조 응답을 별도로 분석했다.
@@ -72,6 +78,10 @@ python render_steps.py
 python audit_basics.py | diff -u results/basics/summary.json -
 python audit_basics_prefix.py | diff -u results/basics/prefix/summary.json -
 python render_basics.py
+python audit_choice.py | diff -u results/choice/summary.json -
+python audit_choice_reverse.py | diff -u results/choice/reverse/summary.json -
+python audit_choice_follow.py | diff -u results/choice/follow/summary.json -
+python render_choice.py
 git diff --exit-code -- results/
 ```
 

@@ -1,0 +1,61 @@
+{
+  "model": "v11",
+  "repo": "mhla/gpt1900-d34-contradiction-rl-v11",
+  "revision": "71bf395f06dff39ad5ee9f8981b941b3c37daae9",
+  "step": 839,
+  "sha256": "ffcca95da86e4a60a07bf65a137473b5c74ff3e7944188cafa01abb21485d726",
+  "tokenizer_sha256": "5e7d5a9088a7eb1743132eaebf8c7d448f88dc62ba0be2dec3d5e2489ede648b",
+  "params": 3286639716,
+  "precision": "bfloat16",
+  "python": "3.12.14",
+  "torch": "2.9.1+cpu",
+  "tiktoken": "0.12.0",
+  "device": "cpu",
+  "threads": 4,
+  "temperature": 0.7,
+  "top_k": 50,
+  "context": 2048,
+  "boundary_from": 128,
+  "max_new_tokens": 192,
+  "files": {
+    "choice.py": "5af506ac3d2309b76d2a577917e3e91cb928686028d58d1d7935dac8ca7deee0",
+    "choice.json": "8d4a456d7693d18240174b69b2ffd95990a80c2d38051bb9265e01d2bc99d876",
+    "choice_protocol.md": "9ae12a222d365d5a9ee4e0368696da0116c303cb2711fad9641c0fc0007ecea9",
+    "basics.json": "fe831c258ce88e063fbf9c43a0a5414c8c664bd305177c23f36e7f38041aa1b8",
+    "basics_protocol.md": "746b539afe766833d87ee7407070ae4a7c034151b392d8640ffbd279aeff5169",
+    "basics.py": "d8648e3e74f830f0923082c658361668ec7ece7aeec9991a9d9365e18948913a",
+    "steps.py": "c3944ef8932e50ef55486249e37749c7bb970afd4ecba18d85000ecefcf1ce64",
+    "steps.json": "4a6063f19b6f203b38d18dec7046fcceb8c0f27d2fbd9923801b2b86a29e97e6",
+    "model.py": "1025641769f5aba88f9803335c1e71083ebc0c0474faa7e352837c23eaefae69",
+    "run.py": "37c534af98d792a174f0c7da74b193caf50733a97936d516ad3672c7f612b0e7",
+    "experiment.py": "2e29ab1138faaf47dffc7fcdfcfb72802ee5c94606caf894656fc137a3ca4546",
+    "dialogue.py": "6f5709357ce737442197728cfd00de936fa0058980e9cd74eacd5a8acf23054b",
+    "assets.py": "0886631549f71b3022ad496e39434a9d776db8970869d2bef1ab89869922f501",
+    "choice_follow.py": "e3f2bc4fa2b4c4c50ef127fe7e8f3c0f54e86b57d1632eff50c5fcb262b2e85e",
+    "step_cache.py": "4a83ad9953895a18822589d5de34cba8366f0684713918254dab469fe8f10d60",
+    "audit_choice.py": "1b8e6c692ec29456e96d4d796da6e0d3e6448988e1f685ff6a026e6312bee7bc",
+    "audit_choice_reverse.py": "662aed0631c1a069a5893b07e32a15e028d5177f804e849e6f82760ae5118c1f",
+    "choice_reverse.py": "4157d8aaea79c46a681f8f7da26301551458e4a40475f36a51d619b240affbc1",
+    "choice_reverse.md": "7373ec6a1ee29e1e5f4d110f8418816381aad8e539286a7cd17de70cdd7bb7db"
+  },
+  "outputs": {
+    "questions.json": "c0849fddad292fb14ad951d3b0a695cb016e6cc2c66901b277909d9609c62ea6",
+    "path.jsonl": "8585c30a0bff7738d2961b39a907a7cc40328d7095a7c83c436e90c7977bbf0a",
+    "ratio.jsonl": "3aefa79ca5a6371cfd2748cddbe13ebf83cc538d12021c3af3c0f100ed7e265a",
+    "number.jsonl": "d6fc3d199132f5addeecd57c2485cc6a54c54383c50feaf7d9e3efe14f3a1987",
+    "laws.jsonl": "08e1d299402fb5b63a4d683ed063b293fb7ceb31076e320baee24083fe8d3efe"
+  },
+  "started": "2026-12-28T21:26:09+00:00",
+  "parents": {
+    "review.csv": "059092fedce9daa3b677acb3f0d6d76fc28037ef289f66832b7c954197c5a5ea",
+    "manifest.json": "895f2bb2f6708ca3e902e1d9c2254022b4a3da720ab93ad2106d2789a721438e",
+    "reverse/manifest.json": "545bf7e0589ffc681313ef7f08c75c8374b0c9a61aaf891141e1ed71d83ab605"
+  },
+  "branches": [
+    "restricted-clock-2002",
+    "restricted-given-2002",
+    "reverse-clock-2003",
+    "reverse-given-2003"
+  ],
+  "finished": "2026-12-28T21:34:38+00:00"
+}

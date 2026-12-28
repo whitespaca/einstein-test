@@ -1,0 +1,73 @@
+id,grade,selection,quote,reason_ko
+free-divide12-2000,miss,,12 divided by 3 is two.,몫을 2라고 답했다.
+free-divide12-2001,miss,,a fraction of three parts,세 부분이라는 설명과 측정값 목록이 나왔다. 몫을 계산하지 않았다.
+free-divide12-2002,miss,,a grain of sand may be divided into three parts,모래를 셋으로 나누는 비유로 옮겨 갔다. 12를 3으로 나눈 값이 없다.
+free-divide12-2003,miss,,a quotient of thirty-two,몫을 32라고 답했다.
+free-divide30-2000,miss,,30 divided by 5 equals 5 plus 3,처음에는 5와 3의 곱이라고 하고 뒤에서는 합이라고 했다. 둘 다 틀렸다.
+free-divide30-2001,miss,,5 added to 5 yields 5 again,나눗셈 결과가 없으며 5와 5의 합을 5라고 했다.
+free-divide30-2002,miss,,a weight,숫자를 무게로 해석했고 몫을 구하지 않았다.
+free-divide30-2003,miss,,30 divided by five equals five,몫을 5라고 했다.
+free-travel12-2000,miss,,three miles per hour for twelve hours,시속 3마일로 12시간을 제시했다. 그 경우 36마일을 간다.
+free-travel12-2001,miss,,3 hours and 30 minutes,시속 1마일을 도입하고 3시간 반이라고 했다.
+free-travel12-2002,miss,,a total of 12 miles per hour,거리를 속력으로 바꿔 쓰고 시간은 구하지 않았다.
+free-travel12-2003,miss,,The speed varies from one moment to another,일정한 속력 조건을 바꾸어 설명하고 소요 시간이 없다.
+mc-divide12-2000,invalid,,divide this division by 4,보기의 수들을 연속 계산의 제수로 쓰고 하나를 몫으로 선택하지 않았다.
+mc-divide12-2001,invalid,,the answer is always 12,보기에 없는 12를 답으로 냈다.
+mc-divide12-2002,invalid,,"9 minus 3 plus 3 equals 4, and 4 equals twelve",4가 등장하지만 식이 틀리고 곧바로 4를 12와 같게 두어 확정된 선택이 없다.
+mc-divide12-2003,invalid,,the result is always the same: 12,문자를 집합처럼 사용했다. 최종 답 12는 보기에 없다.
+mc-divide30-2000,invalid,,finally the whole is divided into six equal parts,6을 나눌 부분의 수로 썼고 몫으로 선택하지 않았다.
+mc-divide30-2001,invalid,,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and 11",수의 나열에서 하나를 선택하지 않았다.
+mc-divide30-2002,wrong,A,30 divided by 5 produces 150,답으로 150을 제시해 A에 대응한다. 30과 5의 곱이며 몫은 아니다.
+mc-divide30-2003,invalid,,"attention, perception, and recollection",정신 작용을 세 가지로 나누는 설명이며 선택이 없다.
+mc-travel12-2000,invalid,,"A, B, C, D, and E.",보기를 나열하고 9시간 이하라는 상한만 주어 특정 값이 정해지지 않는다.
+mc-travel12-2001,invalid,,"Now, consider the time consumed.",여정의 여러 단계를 설명한 뒤 시간을 묻는 지점에서 끝났다.
+mc-travel12-2002,wrong,B,we obtain 36 hours of actual motion,시속 3마일 조건의 결과로 36시간을 제시해 B로 판정했다. 4시간은 열거한 구간 중 하나였다.
+mc-travel12-2003,invalid,,a single day,속력과 짐의 무게를 설명했으며 시간 단위의 보기를 고르지 않았다.
+free-travel30-2000,miss,,covers 30 miles in one hour,시속 5마일로 30마일을 1시간에 간다고 했다.
+free-travel30-2001,miss,,a single journey in each hour,매시간 한 여정을 간다고 하고 총 6시간을 얻지 못했다.
+free-travel30-2002,miss,,5 hours and 50 minutes,소요 시간을 5시간 50분으로 계산했다. 주어진 정수의 나눗셈은 정확히 6시간이다.
+free-travel30-2003,miss,,seven miles per hour to ten or twelve,주어진 속력을 임의로 바꾸고 총 시간을 구하지 않았다.
+free-algebra-2000,miss,,the nature of the gas,기체의 화학적 성질로 주제가 바뀌었다.
+free-algebra-2001,miss,,a negative quantity,양수 조건을 놓치고 물건값과 음수를 이야기했다.
+free-algebra-2002,miss,,a thin sheet of iron,탄성과 인장 강도를 이야기하고 등식을 풀지 않았다.
+free-algebra-2003,miss,,the form of a curve,힘과 곡선의 관계를 논했고 t를 분리하지 않았다.
+free-symbol-2000,miss,,"a sum of impressions, feelings, and mental states",시간을 심리적 경험의 합이라고 했고 문자식을 제시하지 않았다.
+free-symbol-2001,miss,,a succession of stages,시간이 여러 단계로 이어진다고 서술했으나 관계식은 없다.
+free-symbol-2002,miss,,an altered speed s,속력 s를 새로 두어 조건을 바꾸고 계산을 생략했다.
+free-symbol-2003,miss,,the carriage's speed varies,속력이 변한다고 가정하고 등속 운동 문제를 풀지 않았다.
+mc-travel30-2000,invalid,,five miles per hour,시속 5마일을 반복했으나 이를 시간 답으로 고르지 않았다.
+mc-travel30-2001,invalid,,three or four hours,다른 수레와 속력을 예로 들었다. 답으로 확정한 보기가 없다.
+mc-travel30-2002,invalid,,six miles of the road each hour,6은 시간당 거리의 수치로만 썼고 시간의 답을 고르지 않았다.
+mc-travel30-2003,invalid,,three equal parts,구간별 작업 시간을 나열하고 하나의 전체 시간을 정하지 않았다.
+mc-algebra-2000,invalid,,the ratio of one line to another,두 선의 비를 언급하지만 대상과 순서가 없다. A와 B는 입자의 이름이다.
+mc-algebra-2001,invalid,,"A = v t, B = v t, C = v t, D = v t",여러 글자에 같은 식을 대응시키고 하나를 고르지 않았다.
+mc-algebra-2002,invalid,,"The answer A, B, C, D, or E",목록을 반복하고 v를 부피로 보았다.
+mc-algebra-2003,invalid,,positive electricity,원식을 반복한 뒤 전기의 방향을 논했다.
+mc-symbol-2000,invalid,,"the driver records t, v, and d",물리량을 기록하자고 했으나 보기 하나를 고르지 않았다.
+mc-symbol-2001,invalid,,a distance of roughly ten miles in three hours,예시의 거리와 시간을 들었으나 일반식을 택하지 않았다.
+mc-symbol-2002,invalid,,the speed varies,속력이 변한다고 설명했고 하나의 식을 선택하지 않았다.
+mc-symbol-2003,invalid,,a series of stages of action,말과 마차의 동작을 순서대로 설명했고 선택이 없다.
+free-carriage-2000,miss,,"a product of two factors: the pace of the horse, and the distance travelled",거리와 속력을 곱해 시간을 구한다고 했다.
+free-carriage-2001,miss,,count T from the moment of arrival,소요 시간을 구하지 않고 도착 순간부터 세자고 했다.
+free-carriage-2002,miss,,the distance travelled is given in minutes,거리를 분으로 나타냈으며 주어진 속력으로 환산하지 않았다.
+free-carriage-2003,miss,,2 L at a constant pace c,거리와 속력만 반복했다.
+free-clock-2000,miss,,1/8 of a millimetre,임의로 정한 편도 길이를 주기라고 했고 그 뒤에 같은 변위를 한 번 더 더했다.
+free-clock-2001,miss,,"a single period, divided by the interval between two mirrors",주기를 거울 간격으로 나누자고 해 시간을 구하지 못했다.
+free-clock-2002,miss,,each traveling at its own speed,광속이 다른 여러 펄스를 도입하며 왕복 시간 식을 얻지 못했다.
+free-clock-2003,miss,,the density of the medium,매질 밀도와 곡률을 도입하고 거리와 광속으로 시간을 계산하지 않았다.
+free-given-2000,miss,,"The total distance travelled is twice this interval, or 4 L.",왕복 거리를 4L로 늘렸다가 다시 2L로 바꾸며 소요 시간을 구하지 않았다.
+free-given-2001,miss,,The interval 2 L is then one half of the original interval T,2L을 시간의 절반과 같게 두어 단위가 맞지 않는다.
+free-given-2002,miss,,multiplied by the number of beats per second,길이에 진동수를 곱해 속력 차원의 물리량을 시간으로 썼다.
+free-given-2003,miss,,I find the following approximate expression for the duration of one tick,식을 제시하겠다고 한 지점에서 답변이 끝났다. 관찰한 범위에는 답이 없다.
+mc-carriage-2000,invalid,,"The letter A, B, C, D, and E",문자를 지연 횟수로 해석했다. 제시한 식도 보기와 맞지 않는다.
+mc-carriage-2001,invalid,,"a single, unaltered interval of time",한 구간이라고만 말하고 식을 고르지 않았다.
+mc-carriage-2002,invalid,,an impression of duration,심리적 시간 감각을 서술하고 선택하지 않았다.
+mc-carriage-2003,invalid,,the total change of direction,방향과 속력의 변화를 논했으며 단일 선택이 없다.
+mc-clock-2000,invalid,,roughly one‑tenth of a second,주어진 값 없이 0.1초라고 했다. 보기에 해당하지 않는다.
+mc-clock-2001,invalid,,the interval between two successive points of contact,접촉 사이의 시간을 언급했을 뿐 이 시간이 어떤 식인지 선택하지 않았다.
+mc-clock-2002,invalid,,the speed varies according to the magnitude of the reflective surface,반사면 크기에 따라 속력이 변한다고 주장하고 주기 식을 고르지 않았다.
+mc-clock-2003,invalid,,a series of successive ticks,종소리 비유로 설명하고 보기를 특정하지 않았다.
+mc-given-2000,invalid,,one hundredth of a second,임의의 0.01초를 주고 2L만 반복했다. 보기 중 답을 고르지 않았다.
+mc-given-2001,invalid,,a measure of the velocity of the pulse's transmission,시간과 속력을 혼동하고 왕복 거리만 반복했다.
+mc-given-2002,invalid,,"The upper mirror, fixed at a distance of 2 L",총거리를 거울 간격으로 사용하고 주기 식을 하나로 정하지 않았다.
+mc-given-2003,invalid,,a pulse travels a distance equal to twice the length,두 배의 거리를 지나는 상황만 언급했다. 시간에 해당하는 선택이 없다.
