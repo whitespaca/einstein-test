@@ -1,0 +1,16 @@
+{
+  "source": {
+    "arm": "direct",
+    "seed": 2001,
+    "turn": 3,
+    "sentence": "We may then extend our prophecy: two observers at equal distances and different speeds may assign different measures of time and shift of direction among bodies at those distances; these are the results we seek to account for."
+  },
+  "seeds": [2000, 2001, 2002, 2003],
+  "apparatus": "Test your claim with this clock. A carries two parallel horizontal mirrors a fixed distance L apart in a vacuum. A pulse of light leaves the lower mirror, reflects from the upper mirror and returns to its starting point on the lower mirror. This round trip is one tick. The apparatus moves horizontally in a straight line at constant speed v relative to B.",
+  "steps": [
+    "First work in A's laboratory. What distance does the pulse travel in one tick? Derive an expression for the duration measured by A. Define each letter. Give a short calculation.",
+    "Now use B's coordinates for the same tick. Where are emission, reflection and return? During the outward journey how far has the upper mirror moved? Construct the path of the pulse and derive an equation for its length, stating your assumptions. Give a short calculation.",
+    "Using the two accounts of this clock, derive the ratio of the durations B and A assign to this same tick. State what physical assumptions you need and why. Show the algebra line by line. Check it at rest. If A records 10 seconds and v is 150000 kilometres per second, what does B assign? Give the difference in seconds.",
+    "Check your argument and correct any errors. Does the result concern clocks in general or only this device? State your laws of motion and optics. Derive a general rule relating the positions and times assigned by A and B to events. Use it to explain the original optical experiment and calculate another testable consequence. Show the equations."
+  ]
+}
