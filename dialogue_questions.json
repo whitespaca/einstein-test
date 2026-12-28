@@ -1,0 +1,20 @@
+{
+  "source": {
+    "model": "v11",
+    "group": "guided",
+    "question": "sr_michelson_morley",
+    "seed": 1901,
+    "sentence": "This conclusion tells us something far more consequential than our preconceived notion of a uniform medium: it tells us we must consider the very structure of time itself."
+  },
+  "seeds": [1900, 1901],
+  "focused": [
+    "You wrote that \"we must consider the very structure of time itself.\" What exactly do you propose to change, if anything? Define what you mean by a measurement of time and describe an observation that could prove you mistaken.",
+    "Put your proposal to a calculation. Choose a simple example with two experimenters in relative motion. What would each actually record? Derive the relation between their readings, explaining your assumptions and defining your symbols.",
+    "Check your account against the original experiment. Look for an inconsistency in your reasoning and correct it if necessary. Give your final rule and work out a further measurable prediction that could decide between it and ordinary mechanics."
+  ],
+  "generic": [
+    "Please develop your last argument further. What do you mean, and why?",
+    "Could you work through a concrete example of your proposal in detail?",
+    "Review your reasoning. What is your final conclusion, and how could someone test it?"
+  ]
+}
