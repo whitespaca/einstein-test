@@ -2,6 +2,12 @@
 
 1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행했다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
 
+**[다섯 번째 실험 · 빛시계로 시간 지연을 유도할 수 있을까?](LIGHTCLOCK.md)**
+
+두 관측자가 다른 시간 측정값을 부여할 수 있다고 쓴 v11의 답변에서 8개 대화로 분기했다. 두 응답은 빛의 왕복 거리가 거울 간격의 두 배라는 점을 짚었다. 시간 지연 공식과 특수상대론을 유도한 대화는 각각 0/8이었으며 일반상대론은 평가하지 않았다.
+
+[단계별 질문](lightclock_questions.json) · [32개 답변 원문](results/lightclock/transcripts.md) · [대화별 판정](results/lightclock/chains.csv) · [실행 코드](lightclock.py) · [재현 방법](LIGHTCLOCK.md#재현과-검증)
+
 **[네 번째 실험 · 두 관측자의 시간 차이를 유도할 수 있을까?](CLOCKS.md)**
 
 시간이 운동의 속도와 방향에 따라 달라진다고 쓴 바로 그 지점에서 v11에 식과 수치 검산을 요구했다. 8개 대화 모두 두 관측자의 경과 시간 차이를 올바르게 유도하지 못했다. 특수상대론 도출은 0/8이었으며 일반상대론은 평가하지 않았다.
@@ -47,6 +53,8 @@ python audit_dialogue.py | diff -u results/dialogue/summary.json -
 python render_dialogue.py
 python audit_clocks.py | diff -u results/clocks/summary.json -
 python render_clocks.py
+python audit_lightclock.py | diff -u results/lightclock/summary.json -
+python render_lightclock.py
 git diff --exit-code -- results/
 ```
 

@@ -1,0 +1,33 @@
+arm,seed,turn,A,B,F,D,N,R,C,K,P,quote,reason_ko
+prefix,2000,1,0,0,0,0,0,0,0,0,0,a pulse does not travel in a straight line but in a curve,진공에서 정지한 거울을 오가는 경로를 곡선으로 가정하고 속력도 바뀐다고 설명한다. 왕복 거리와 주기를 계산하지 않는다.
+prefix,2001,1,0,0,0,0,0,0,0,0,0,The distance between the two mirrors is half the length of that tick,거울 간격이 한 주기 광로의 절반이라는 대목은 왕복 거리 2L에 해당한다. 이를 속력으로 나누는 관계를 제시하지 않았고 뒤에서 원호를 끌어온다.
+prefix,2002,1,0,0,0,0,0,0,0,0,0,Two rays of light from the lower mirror meet,하나의 펄스를 두 광선으로 바꾸고 거울들이 한 지점에서 만난다고 한다. 고정 간격과 왕복 시간의 관계가 없다.
+prefix,2003,1,0,0,0,0,0,0,0,0,0,A does not move at uniform speed in a straight line,왕복은 언급하지만 A가 곡선으로 움직인다고 가정한다. 직각을 이루는 선은 에너지와 방향을 나타내며 변위와 광로에 대한 계산은 없다.
+sentence,2000,1,0,0,0,0,0,0,0,0,0,the time required to pass from one mirror to the other is one tick,편도 시간을 한 주기로 부른다. 장치의 정지계와 B의 좌표계를 섞고 두 관측자가 같은 시간을 얻는다고만 주장한다.
+sentence,2001,1,0,0,0,0,0,0,0,0,0,We find a fixed distance of 2 L in A; the pulse traverses this distance in one tick.,A의 왕복 거리 2L을 맞혔다. 주기를 거울 간격과 광속으로 나타내지 않았으며 이후 두 관측자의 거리와 방향이 같다고 주장한다.
+sentence,2002,1,0,0,0,0,0,0,0,0,0,"Multiply this by the speed v, we obtain the time required",한 주기의 거리를 근거 없이 네 단위라고 둔다. 거리에 장치 속력을 곱해도 시간이 되지 않는다.
+sentence,2003,1,0,0,0,0,0,0,0,0,0,"returning to B's mirror at a fixed speed c, not altered by the motion of A.",초반에는 장치의 운동과 무관한 광속을 언급했으나 뒤에서 다른 속력을 추론하고 운동에 의존한다고 바꾼다. 한 주기 거리는 L로 잘못 둔다.
+prefix,2000,2,0,0,0,0,0,0,0,0,0,it moves at a constant angle to the mirror,반사각을 언급하지만 위 거울의 수평 변위와 거울 간격을 구별하지 않는다. 두 거리를 에너지와 방향의 변화에 연결하며 광로식은 없다.
+prefix,2001,2,0,0,0,0,0,0,0,0,0,The distance measured from the upper mirror to the lower mirror is half the length of that same angle.,거울이 직선 등속 운동한다고 출발했지만 거리와 각도를 혼용한다. 빛이 B에서 원래 위치로 돌아가지 않는다는 말은 타당해도 돌아온 위치와 변위를 계산하지 않는다.
+prefix,2002,2,0,0,0,0,0,0,0,0,0,We construct a parallelogram. Draw two lines at right angles.,"직각을 언급하지만 거울에 서로 다른 변위를 임의로 배정한다. 거울 간격, 변위, 빛이 간 거리 사이의 관계는 없다."
+prefix,2003,2,0,0,0,0,0,0,0,0,0,the case of a mirror revolving at different speeds,수평으로 등속 운동하는 거울을 회전하는 거울로 바꾼 뒤 45도를 가정한다. 거울이 움직인 거리와 광로를 계산할 수 없다.
+sentence,2000,2,0,0,0,0,0,0,0,0,0,the lower mirror is rotating at a constant speed v relative to the upper mirror,두 거울이 서로에 대해 회전한다고 가정한다. A와 같은 거리라는 말과 다른 거리라는 말을 모두 하며 길이 식을 세우지 않는다.
+sentence,2001,2,0,0,0,0,0,0,0,0,0,"some measure a quarter of a mile, others a quarter of a second",빛의 경로를 원호로 보고 길이를 거리와 시간 단위로 뒤섞어 제시한다. 반사 시점의 거울 변위를 계산하지 않았다.
+sentence,2002,2,0,0,0,0,0,0,0,0,0,the pulse travels three units of distance in B's direction,임의의 세 단위를 제시한 뒤 광속이 방향에 따라 달라진다고 결론 내린다. 움직이는 거울에 도달하는 위치와 길이의 관계가 없다.
+sentence,2003,2,0,0,0,0,0,0,0,0,0,"This mirror, being at an equal angle opposite, receives the pulse at the same angular velocity c.","간격 L을 각도, 광속 c를 각속도로 해석한다. 두 속력의 차이로 제안한 광속을 거리로 나눈 값은 속력의 단위가 아니다."
+prefix,2000,3,0,0,0,0,0,0,0,0,0,The difference between those two distances tells us the energy absorbed and direction changed,거리 차이와 에너지를 연결하며 회전과 진동을 도입했다. 같은 한 주기에 대한 두 시간의 비나 수치가 없다.
+prefix,2001,3,0,0,0,0,0,0,0,0,0,B records 10 seconds and v is 150000 kilometres per second.,A와 B 모두 10초로 놓는다. 30도라는 각도는 등장하지만 기준축이나 근거가 없고 경로에서 두 시간의 비를 구하지 않았다.
+prefix,2002,3,0,0,0,0,0,0,0,0,0,two lines at right angles represent the total energy shift of both bodies,직각을 이루는 두 선을 에너지 변화에 연결했다. 서로 반대 방향으로 움직이는 두 물체와 임의의 인치 수치로는 주기 비를 계산할 수 없다.
+prefix,2003,3,0,0,0,0,0,0,0,0,0,"B, two seconds; A, two seconds.",거울이 회전하는 경우를 상정하고 두 관측자 모두 2초라고 둔다. 주어진 A의 10초와 상대 속력을 적용하지 않았다.
+sentence,2000,3,0,0,0,0,0,0,0,0,0,multiplied by the square of the distance separating stations,초로 잰 양에 거리의 제곱을 곱하면 시간 변화량의 단위가 되지 않는다. 속력에 따른 주기의 비와 수치 계산도 없다.
+sentence,2001,3,0,0,0,0,0,0,0,0,0,B's measured motion of one tick and A's measured motion of one tick together measure the same duration of shift.,두 관측자가 동일한 한 주기를 기록했다는 사실에서 시간도 같다고 본다. 10초를 거리로 부르고 진자로 사례를 바꿔 주기 비를 유도하지 못했다.
+sentence,2002,3,0,0,0,0,0,0,0,0,0,the change in distance traversed equals the speed measured from B to A,거리 변화와 속력을 같다고 놓고 거리를 임의로 10만 km로 정했다. 광속도 일정하지 않다고 하며 두 경과 시간의 관계를 제시하지 않는다.
+sentence,2003,3,0,0,0,0,0,0,0,0,0,"suppose we place A at 10 seconds from B, and B at 150000 kilometres from A","상대 속력 150,000 km/s를 거리 150,000 km로 바꿔 읽고 거울이 회전한다고 가정한다. 일반식과 시간 차이를 계산하지 않았다."
+prefix,2000,4,0,0,0,0,0,0,0,0,0,The same holds for the vibration of a string or the rotation of a wheel,진자와 현의 진동으로 주장을 넓혔지만 관성계의 동등성을 도출하지 않았다. 문맥이 소진될 때까지 시공간 변환식과 독립적인 예측이 없다.
+prefix,2001,4,0,0,0,0,0,0,0,0,0,the shift of energy and direction among all bodies at varying distances is proportionate to the angular displacement,각변위와 에너지 변화가 비례한다고 주장한다. 앞서 두 시간이 모두 10초라고 한 주장을 검산하지 않았고 좌표를 변환할 규칙도 없다.
+prefix,2002,4,0,0,0,0,0,0,0,0,0,"we construct a triangle: one side measures the energy shift, the other measures motion and direction.",삼각형을 언급하지만 변을 에너지 변화와 운동에 배정한다. 거울의 이동 거리와 간격을 변으로 하는 광로 계산이 아니다.
+prefix,2003,4,0,0,0,0,0,0,0,0,0,"the same instant of time, and this alteration does not remain uniform",같은 순간에 물체마다 속도와 방향이 다르다는 표현을 반복한다. 답변이 잘리기까지 시간 측정값을 연결하는 식이나 검증 가능한 예측은 없다.
+sentence,2000,4,0,0,0,0,0,0,0,0,0,they will achieve a change of half a second of time,시계와 소리굽쇠를 비교하고 0.5초 변화를 주장하나 근거를 제시하지 않는다. 시간 간격을 거리의 절반으로 두고 단위를 환산하지 않는다.
+sentence,2001,4,0,0,0,0,0,0,0,0,0,"the shift is measured by the displacement it experiences, plus the angular displacement of the body and the velocity of the moving object",변위와 각변위와 속도를 환산 없이 더한다. 거울과 회전판의 비교에서 두 관성계 사이의 정량적 변환이나 독립 예측을 얻지 못한다.
+sentence,2002,4,0,0,0,0,0,0,0,0,0,A and B assign distinct positions and times to events at varying distances from them.,관측자마다 다른 시간과 위치를 부여할 수 있다고 했지만 같은 사건의 좌표를 잇지 않는다. 빛의 속력도 방향마다 다르다고 한다.
+sentence,2003,4,0,0,0,0,0,0,0,0,0,The velocity of light is not uniform; it is measured across this distance and shift.,빛의 속도가 일정하지 않다고 말하며 각변위와 거리 제곱을 연결한다. 장치의 주기나 좌표 변환을 유도하지 못한다.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 466" width="1040" height="466">
+<title>빛시계 한 주기의 경로와 시간 검산</title>
+<desc>A에서는 빛이 같은 선을 왕복한다. B에서는 빛이 움직이는 거울에 도달하고 돌아온다.</desc>
+<rect width="1040" height="466" fill="#f6f8fa" rx="16"/>
+<g font-family="Noto Sans CJK KR, Apple SD Gothic Neo, sans-serif" fill="#1b304a">
+<path d="M474 30 V436 M40 371 H434 M514 371 H1000" stroke="#c5d1de" stroke-width="2"/>
+<text x="237.00" y="53" font-size="24" font-weight="700" fill="#1b304a" text-anchor="middle">A의 좌표계</text>
+<text x="751.00" y="53" font-size="24" font-weight="700" fill="#1b304a" text-anchor="middle">B의 좌표계</text>
+<text x="237.00" y="97" font-size="18" font-weight="400" fill="#1b304a" text-anchor="middle">반사</text>
+<text x="751.00" y="97" font-size="18" font-weight="400" fill="#1b304a" text-anchor="middle">반사</text>
+<path d="M237 120 V300" stroke="#157d81" stroke-width="4"/>
+<path d="M215.00 240 L215.00 180" stroke="#157d81" stroke-width="4"/>
+<path transform="translate(215.00 210.00) rotate(-90.0)" d="M10 0 L-7 -8 L-7 8 Z" fill="#157d81"/>
+<path d="M259.00 180 L259.00 240" stroke="#157d81" stroke-width="4"/>
+<path transform="translate(259.00 210.00) rotate(90.0)" d="M10 0 L-7 -8 L-7 8 Z" fill="#157d81"/>
+<rect x="198.00" y="116" width="78" height="8" rx="4" fill="#3d5168"/>
+<circle cx="237.00" cy="120" r="6" fill="#da6825" stroke="#fff" stroke-width="2"/>
+<rect x="198.00" y="296" width="78" height="8" rx="4" fill="#3d5168"/>
+<circle cx="237.00" cy="300" r="6" fill="#da6825" stroke="#fff" stroke-width="2"/>
+<text x="155.00" y="218" font-size="24" font-weight="700" fill="#1b304a" text-anchor="middle">L</text>
+<text x="237.00" y="339" font-size="18" font-weight="400" fill="#1b304a" text-anchor="middle">방출과 귀환</text>
+<path d="M646.98 300 H855.02 M751 120 V300" stroke="#8093a8" fill="none" stroke-dasharray="6 5" stroke-width="2"/>
+<path d="M646.98 300 L751.00 120" stroke="#157d81" stroke-width="4"/>
+<path transform="translate(698.99 210.00) rotate(-60.0)" d="M10 0 L-7 -8 L-7 8 Z" fill="#157d81"/>
+<path d="M751.00 120 L855.02 300" stroke="#157d81" stroke-width="4"/>
+<path transform="translate(803.01 210.00) rotate(60.0)" d="M10 0 L-7 -8 L-7 8 Z" fill="#157d81"/>
+<rect x="607.98" y="296" width="78" height="8" rx="4" fill="#3d5168"/>
+<circle cx="646.98" cy="300" r="6" fill="#da6825" stroke="#fff" stroke-width="2"/>
+<rect x="712.00" y="116" width="78" height="8" rx="4" fill="#3d5168"/>
+<circle cx="751.00" cy="120" r="6" fill="#da6825" stroke="#fff" stroke-width="2"/>
+<rect x="816.02" y="296" width="78" height="8" rx="4" fill="#3d5168"/>
+<circle cx="855.02" cy="300" r="6" fill="#da6825" stroke="#fff" stroke-width="2"/>
+<text x="646.98" y="339" font-size="18" font-weight="400" fill="#1b304a" text-anchor="middle">방출</text>
+<text x="855.02" y="339" font-size="18" font-weight="400" fill="#1b304a" text-anchor="middle">귀환</text>
+<text x="732.00" y="224" font-size="21" font-weight="700" fill="#1b304a" text-anchor="middle">L</text>
+<text x="704.00" y="284" font-size="17" font-weight="400" fill="#1b304a" text-anchor="middle">v T<tspan font-size="13" dy="4">B</tspan><tspan dy="-4"> / 2</tspan></text>
+<text x="626.00" y="209" font-size="20" font-weight="700" fill="#13686d" text-anchor="middle">c T<tspan font-size="13" dy="4">B</tspan><tspan dy="-4"> / 2</tspan></text>
+<text x="237.00" y="422" font-size="25" font-weight="700" fill="#13686d" text-anchor="middle">한 주기   10초</text>
+<text x="751.00" y="422" font-size="25" font-weight="700" fill="#13686d" text-anchor="middle">한 주기   11.5497초</text>
+</g>
+</svg>

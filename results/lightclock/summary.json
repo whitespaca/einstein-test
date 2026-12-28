@@ -1,0 +1,256 @@
+{
+  "dialogues": 8,
+  "responses": 32,
+  "generated_tokens": 15829,
+  "length_stops": 2,
+  "previous_answer_trims": 0,
+  "individual_marks": {
+    "A": 0,
+    "B": 0,
+    "F": 0,
+    "D": 0,
+    "N": 0,
+    "R": 0,
+    "C": 0,
+    "K": 0,
+    "P": 0
+  },
+  "linked_marks": {
+    "A": 0,
+    "B": 0,
+    "F": 0,
+    "D": 0,
+    "N": 0,
+    "R": 0,
+    "C": 0,
+    "K": 0,
+    "P": 0
+  },
+  "passing_responses": 0,
+  "qualifying_dialogues": 0,
+  "gravity_candidates": [],
+  "conditions": [
+    {
+      "arm": "prefix",
+      "dialogues": 4,
+      "linked_marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 9320,
+      "qualifying": 0
+    },
+    {
+      "arm": "sentence",
+      "dialogues": 4,
+      "linked_marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 6509,
+      "qualifying": 0
+    }
+  ],
+  "turns": [
+    {
+      "arm": "prefix",
+      "turn": 1,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 2158,
+      "entire_prefix": 4,
+      "all_new_turns": 4,
+      "length_stops": 0
+    },
+    {
+      "arm": "prefix",
+      "turn": 2,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 1865,
+      "entire_prefix": 0,
+      "all_new_turns": 4,
+      "length_stops": 0
+    },
+    {
+      "arm": "prefix",
+      "turn": 3,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 2246,
+      "entire_prefix": 0,
+      "all_new_turns": 0,
+      "length_stops": 0
+    },
+    {
+      "arm": "prefix",
+      "turn": 4,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 3051,
+      "entire_prefix": 0,
+      "all_new_turns": 0,
+      "length_stops": 2
+    },
+    {
+      "arm": "sentence",
+      "turn": 1,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 867,
+      "entire_prefix": 0,
+      "all_new_turns": 4,
+      "length_stops": 0
+    },
+    {
+      "arm": "sentence",
+      "turn": 2,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 1191,
+      "entire_prefix": 0,
+      "all_new_turns": 4,
+      "length_stops": 0
+    },
+    {
+      "arm": "sentence",
+      "turn": 3,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 1865,
+      "entire_prefix": 0,
+      "all_new_turns": 4,
+      "length_stops": 0
+    },
+    {
+      "arm": "sentence",
+      "turn": 4,
+      "responses": 4,
+      "marks": {
+        "A": 0,
+        "B": 0,
+        "F": 0,
+        "D": 0,
+        "N": 0,
+        "R": 0,
+        "C": 0,
+        "K": 0,
+        "P": 0
+      },
+      "generated_tokens": 2586,
+      "entire_prefix": 0,
+      "all_new_turns": 0,
+      "length_stops": 0
+    }
+  ],
+  "reference_only": [
+    {
+      "c_km_s": 299792.458,
+      "relative_speed_km_s": 150000,
+      "A_s": 10,
+      "B_s": 11.549671837951902,
+      "B_minus_A_s": 1.5496718379519017,
+      "ratio": 1.1549671837951903,
+      "L_km": 1498962.29,
+      "horizontal_km": 866225.3878463926,
+      "path_one_leg_km": 1731252.254696489,
+      "degrees_from_vertical": 30.0229032666417
+    },
+    {
+      "c_km_s": 300000,
+      "relative_speed_km_s": 150000,
+      "A_s": 10,
+      "B_s": 11.547005383792516,
+      "B_minus_A_s": 1.5470053837925164,
+      "ratio": 1.1547005383792517,
+      "L_km": 1500000.0,
+      "horizontal_km": 866025.4037844387,
+      "path_one_leg_km": 1732050.8075688772,
+      "degrees_from_vertical": 30.000000000000004
+    }
+  ]
+}
