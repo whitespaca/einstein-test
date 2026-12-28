@@ -2,6 +2,14 @@
 
 1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행했다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
 
+**[세 번째 실험 · 시간의 구조를 다시 물은 결과](DIALOGUE.md)**
+
+GPT-1900 v11의 한 답변을 골라 정답 없이 세 차례씩 질문했다. 8개 대화에서 후속 답변 24개를 얻었다. 모델은 시간과 운동의 관계를 언급했지만 특수상대론을 도출하지 못해 일반상대론은 평가하지 않았다.
+
+[대화 원문](results/dialogue/transcripts.md) · [후속 질문](dialogue_questions.json) · [실행 코드](dialogue.py) · [대화별 판정](results/dialogue/chains.csv) · [재현 방법](DIALOGUE.md#재현과-검증)
+
+## 앞선 두 실험
+
 **최대 문맥 재실험에서도 특수상대론 도출은 개방형 24개 중 0건이었다.** 처음에 512토큰에서 잘렸던 23개 답변 모두 더 길어졌다. 두 실험의 앞부분은 15,506토큰 전부 일치했고, 새 실험의 총출력은 39,340토큰이었다. 후속 조건을 충족하지 않아 일반상대론은 평가하지 않았다.
 
 | 실행 | 보고서 | 기본 모델 답변 | v11 답변 | 판정 근거 |
@@ -29,6 +37,8 @@ python repetition.py | diff -u results/repetition.json -
 python render.py
 python compare_context.py | diff -u results/full/comparison.json -
 python render_full.py
+python audit_dialogue.py | diff -u results/dialogue/summary.json -
+python render_dialogue.py
 git diff --exit-code -- results/
 ```
 

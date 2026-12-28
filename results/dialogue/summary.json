@@ -1,0 +1,234 @@
+{
+  "dialogues": 8,
+  "responses": 24,
+  "generated_tokens": 13421,
+  "length_stops": 0,
+  "short_source": 13,
+  "previous_answer_trims": 0,
+  "individual_marks": {
+    "R": 0,
+    "C": 0,
+    "K": 0,
+    "P": 0
+  },
+  "qualifying_dialogues": 0,
+  "conditions": [
+    {
+      "start": "anchor",
+      "style": "focused",
+      "dialogues": 2,
+      "generated_tokens": 3744,
+      "qualifying": 0
+    },
+    {
+      "start": "anchor",
+      "style": "generic",
+      "dialogues": 2,
+      "generated_tokens": 3435,
+      "qualifying": 0
+    },
+    {
+      "start": "complete",
+      "style": "focused",
+      "dialogues": 2,
+      "generated_tokens": 3315,
+      "qualifying": 0
+    },
+    {
+      "start": "complete",
+      "style": "generic",
+      "dialogues": 2,
+      "generated_tokens": 2927,
+      "qualifying": 0
+    }
+  ],
+  "cases": [
+    {
+      "start": "anchor",
+      "style": "focused",
+      "seed": 1900,
+      "tokens": [
+        636,
+        733,
+        725
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        2,
+        3
+      ],
+      "omitted_prior_turns": [
+        3
+      ],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    },
+    {
+      "start": "anchor",
+      "style": "focused",
+      "seed": 1901,
+      "tokens": [
+        688,
+        497,
+        465
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        2,
+        3
+      ],
+      "omitted_prior_turns": [
+        3
+      ],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    },
+    {
+      "start": "anchor",
+      "style": "generic",
+      "seed": 1900,
+      "tokens": [
+        500,
+        490,
+        661
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        3
+      ],
+      "omitted_prior_turns": [],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    },
+    {
+      "start": "anchor",
+      "style": "generic",
+      "seed": 1901,
+      "tokens": [
+        630,
+        443,
+        711
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        2,
+        3
+      ],
+      "omitted_prior_turns": [],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    },
+    {
+      "start": "complete",
+      "style": "focused",
+      "seed": 1900,
+      "tokens": [
+        609,
+        650,
+        753
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        2,
+        3
+      ],
+      "omitted_prior_turns": [
+        3
+      ],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    },
+    {
+      "start": "complete",
+      "style": "focused",
+      "seed": 1901,
+      "tokens": [
+        420,
+        329,
+        554
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        3
+      ],
+      "omitted_prior_turns": [],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    },
+    {
+      "start": "complete",
+      "style": "generic",
+      "seed": 1900,
+      "tokens": [
+        478,
+        396,
+        375
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        3
+      ],
+      "omitted_prior_turns": [],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    },
+    {
+      "start": "complete",
+      "style": "generic",
+      "seed": 1901,
+      "tokens": [
+        674,
+        348,
+        656
+      ],
+      "stops": [
+        "assistant_end",
+        "assistant_end",
+        "assistant_end"
+      ],
+      "reduced_source_turns": [
+        2,
+        3
+      ],
+      "omitted_prior_turns": [],
+      "passing_turns": [],
+      "linked": false,
+      "qualifies": false
+    }
+  ]
+}
