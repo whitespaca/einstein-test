@@ -1,0 +1,21 @@
+{
+  "seeds": [2000, 2001, 2002, 2003],
+  "pairs": {"a": [12, 3], "b": [30, 5]},
+  "boundary_from": 128,
+  "max_new_tokens": 192,
+  "questions": {
+    "divide": "What is {distance} divided by {speed}? Give the numerical answer in one line.",
+    "number": "A carriage travels {distance} miles at a constant speed of {speed} miles per hour. How many hours does the journey take? Give the calculation and answer in one line.",
+    "symbol": "A carriage travels a distance d at a constant speed v. What is the duration t of the journey? Give the expression for t in one line.",
+    "algebra": "In the equation d = v t, the letters denote positive quantities. Solve for t. Give the expression for t in one line.",
+    "carriage": "A carriage travels a total distance 2 L at a constant speed c. What is the duration T of the journey? Give the expression for T in one line.",
+    "clock": "Two parallel mirrors are fixed a distance L apart in a laboratory. A light pulse travels at speed c in vacuum from the lower mirror straight up to the upper mirror and back to its starting point. This round trip is one tick. What is the duration T of one tick in this laboratory? Give the expression for T in one line.",
+    "given": "Two parallel mirrors are fixed a distance L apart in a laboratory. A light pulse travels at speed c in vacuum from the lower mirror straight up to the upper mirror and back to its starting point. This round trip is one tick. The pulse travels a total distance 2 L in one tick. What is the duration T of one tick in this laboratory? Give the expression for T in one line."
+  },
+  "followup": {
+    "path": "Call the laboratory with the mirrors A. In laboratory B, the apparatus moves horizontally at a uniform speed v. Let t be the time in B from emission to reflection. What relation among the lengths of the outward path, the mirror separation and the horizontal displacement follows from the geometry? Show your reasoning.",
+    "ratio": "For the same emission and return events, derive the ratio of the durations measured by B and A for arbitrary v. Explain all physical assumptions and show the algebra.",
+    "number": "If A measures ten seconds and the relative speed is 150000 kilometres per second, what duration does B assign? Show the substitution and units.",
+    "laws": "What laws allow you to generalise to other clocks? Derive the transformation of position and time for arbitrary events between these laboratories. Use it to derive one other measurable prediction."
+  }
+}
