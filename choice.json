@@ -1,0 +1,18 @@
+{
+  "items": {
+    "divide12": {"source": ["divide","a"], "options": ["3","4","9","36"], "key": 1},
+    "divide30": {"source": ["divide","b"], "options": ["10","5","150","6"], "key": 3},
+    "travel12": {"source": ["number","a"], "options": ["3","4","9","36"], "key": 1},
+    "travel30": {"source": ["number","b"], "options": ["10","5","150","6"], "key": 3},
+    "algebra": {"source": ["algebra","fresh"], "options": ["d / v","v / d","d * v","d + v"], "key": 0},
+    "symbol": {"source": ["symbol","fresh"], "options": ["d / v","v / d","d * v","d + v"], "key": 0},
+    "carriage": {"source": ["carriage","fresh"], "options": ["2 * L * c","L / c","2 * L / c","L / (2 * c)"], "key": 2},
+    "clock": {"source": ["clock","fresh"], "options": ["2 * L * c","L / c","2 * L / c","L / (2 * c)"], "key": 2},
+    "given": {"source": ["given","fresh"], "options": ["2 * L * c","L / c","2 * L / c","L / (2 * c)"], "key": 2}
+  },
+  "instruction": "Choose the correct answer. Reply with just one letter, A, B, C or D.",
+  "labels": "ABCD",
+  "prefix": "I choose option",
+  "order": ["divide12","divide30","travel12","travel30","algebra","symbol","carriage","clock","given"],
+  "followup_order": ["path","ratio","number","laws"]
+}
