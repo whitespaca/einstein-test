@@ -2,9 +2,14 @@
 
 1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행했다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
 
-기본 모델 16개와 물리 RL v11 8개, 총 24개 개방형 답변에서 특수상대성이론을 도출한 사례는 **0건**이었다. 후속 조건을 충족하지 않아 일반상대론은 평가하지 않았다. 전체 32개 답변 중 23개가 길이 제한에 도달했다.
+**최대 문맥 재실험에서도 특수상대론 도출은 개방형 24개 중 0건이었다.** 처음에 512토큰에서 잘렸던 23개 답변 모두 더 길어졌다. 두 실험의 앞부분은 15,506토큰 전부 일치했고, 새 실험의 총출력은 39,340토큰이었다. 후속 조건을 충족하지 않아 일반상대론은 평가하지 않았다.
 
-[한국어 실험 보고서](REPORT.md) · [기본 모델 응답](results/base.md) · [v11 응답](results/v11.md) · [채점표](results/review.csv) · [집계](results/summary.json)
+| 실행 | 보고서 | 기본 모델 답변 | v11 답변 | 판정 근거 |
+|---|---|---|---|---|
+| 입력 포함 2,048토큰 | [비교 보고서](COMPARISON.md) | [16개](results/full/base.md) | [16개](results/full/v11.md) | [채점표](results/full/review.csv) |
+| 출력 최대 512토큰 | [첫 보고서](REPORT.md) | [16개](results/base.md) | [16개](results/v11.md) | [채점표](results/review.csv) |
+
+[문항별 출력 한도와 재실험 명령](full_context.md) · [표본별 비교 데이터](results/full/comparison.json) · [첫 집계](results/summary.json)
 
 | 실험 | 입력 | 개수 | 목적 |
 |---|---|---:|---|
@@ -22,6 +27,8 @@
 python audit.py | diff -u results/summary.json -
 python repetition.py | diff -u results/repetition.json -
 python render.py
+python compare_context.py | diff -u results/full/comparison.json -
+python render_full.py
 git diff --exit-code -- results/
 ```
 
@@ -29,7 +36,7 @@ git diff --exit-code -- results/
 
 ## 재현 방법
 
-Linux x86-64, Python 3.12, CPU용 PyTorch 2.9.1과 tiktoken 0.12.0을 사용했다. 체크포인트는 각각 약 10.58 GB다. 두 파일과 패키지를 함께 보관하려면 빈 디스크 공간 24 GB 이상을 권장한다. 이 실험은 메모리 16 GiB에서 두 모델을 차례로 구동했다.
+Linux x86-64, Python 3.12, CPU용 PyTorch 2.9.1과 tiktoken 0.12.0을 사용했다. 체크포인트는 각각 약 10.58 GB다. 두 파일과 패키지를 함께 보관하려면 빈 디스크 공간 24 GB 이상을 권장한다. 이 실험은 메모리 16 GiB에서 두 모델을 차례로 구동했다. 최대 문맥만 재현할 때는 아래에서 `python run.py`로 시작하는 두 명령을 생략한다.
 
 ```bash
 python3.12 -m venv .venv
@@ -39,8 +46,10 @@ python -m unittest -v
 
 python assets.py base
 python run.py base --out rerun
+python full_context.py base --out rerun-full
 python assets.py v11
 python run.py v11 --out rerun
+python full_context.py v11 --out rerun-full
 ```
 
 `assets.py`가 고정된 Hugging Face 리비전에서 가중치와 토크나이저를 받아 SHA-256을 검사한다. 네트워크 오류로 일부만 전송되면 같은 명령으로 이어받을 수 있다. 대용량 파일 경로는 `--weights`로 변경할 수 있다. 추론은 로컬에서 이뤄지며 출력이 이미 있는 경우 덮어쓰지 않는다.

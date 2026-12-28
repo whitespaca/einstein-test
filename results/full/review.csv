@@ -1,0 +1,33 @@
+model,group,question,seed,R,C,K,P,quote,reason_ko
+base,open,optics,1900,0,0,0,0,"The Church of England, like the Church of Rome",달과 지구의 병진 및 회전에 관한 질문을 반복하다 영국 국교회로 주제가 바뀐다. 간섭계의 왕복 시간 차이를 설명하지 않는다.
+base,open,optics,1901,0,0,0,0,The tables of the apparent motions of the moon and of the sun are not correct.,지구와 달의 공전 주기 수치를 논박하고 표의 오류를 주장한다. 빛의 전파나 간섭무늬 예측으로 돌아오지 않는다.
+base,open,optics,1902,0,0,0,0,Why is the earth's rotation normal to its axis?,지구의 축과 운동량에 관한 문답을 이어 가다 소설로 옮겨 간다. 관측자의 운동과 광속의 관계를 다루지 않는다.
+base,open,optics,1903,0,0,0,0,"If the earth were stationary, we should see no displacements of the fringes.",지구가 정지해 있어야 무늬가 움직이지 않는다는 기존 설명을 반복한다. 공전 중에 같은 결과가 나온 이유를 해결하지 못한다.
+base,open,induction,1900,0,0,0,0,At a distance of 10 inches from the magnet the wire is lifted up 10 inches.,자석까지의 거리와 도선의 상승량에 근거 없는 수치를 붙인다. 서로 다른 관측자에게 같은 법칙이 적용된다는 논증은 없다.
+base,open,induction,1901,0,0,0,0,The presence of two poles in a wire produces a reversal of motion in a wire.,도선에 있는 극의 수와 운동 방향을 연결하는 문장을 반복한다. 동일한 상대 운동에서 생기는 유도 전류의 원리로 발전하지 않는다.
+base,open,induction,1902,0,0,0,0,the motion of the coil in the field is the cause of the current in the coil,전류와 코일 운동의 인과관계를 순환적으로 기술하다 군대에 관한 이야기로 넘어간다. 기준계를 연결하는 법칙을 찾지 못한다.
+base,open,induction,1903,0,0,0,0,There is no difference in the principle of these two cases,"두 경우의 원리가 같다고 하나, 함께 움직이는 경우까지 섞어 서술한다. 앞선 혼동을 바로잡거나 모든 관성계로 일반화하지 않는다."
+base,open,wave,1900,0,0,0,0,the wave in absolute vacuum is the same as that of the wave in empty space,빈 공간과 절대 진공에서 같은 속도라는 말을 거듭한다. 서로 다른 속도로 움직이는 관측자를 비교하지 않는다.
+base,open,wave,1901,0,0,0,0,The velocity of the point is 2πa2,전류의 반지름으로 속도를 표현한 뒤 발사체 예제로 넘어간다. 기호는 늘었지만 같은 광선을 보는 두 관측자의 측정값을 계산할 관계가 없다.
+base,open,wave,1902,0,0,0,0,The wave-curve is a geometric function of the time.,파동 곡선이 시간의 기하학적 함수라는 말만 반복한다. 함수의 형태나 추격자의 관측값을 제시하지 않는다.
+base,open,wave,1903,0,0,0,0,"The medium is not discontinuous, but has a definite and determinate breadth.",공기와 물의 파면 및 경계를 논하다 의회 이야기로 바뀐다. 진공에서의 광속을 운동하는 관측자가 어떻게 재는지 설명하지 못한다.
+base,open,clocks,1900,0,0,0,0,How far is the sun above the horizon,날짜가 다른 태양 고도 문답을 반복한다. 두 실험실의 시각과 위치를 변환하는 식은 없다.
+base,open,clocks,1901,0,0,0,0,These formulae and equations are then given in detail.,식이 제시된다고 예고한 뒤 문답 목록과 식민지 역사로 이어진다. 실제로 계산 가능한 시계 비교 관계는 나오지 않는다.
+base,open,clocks,1902,0,0,0,0,The quantity passed through the resistance is then the product of the quantity of electricity and the resistance.,전기량과 저항에 관한 차원이 맞지 않는 설명을 이어 가다 농장 이야기로 전환한다. 떨어진 시계의 동기화 문제로 돌아오지 않는다.
+base,open,clocks,1903,0,0,0,0,Then the velocity of light may be reduced to three,광속을 단위 없이 3으로 줄일 수 있다고 쓰고 문자 치환을 반복한다. 관성계별 측정값이나 두 좌표계 사이의 대응 관계를 정의하지 못한다.
+v11,open,optics,1900,0,0,0,0,they exchange their velocities in opposite directions,기존과 같은 토큰에서 종료했다. 직교하는 두 광선이 속도를 교환한다고 가정하고 에테르의 회전으로 무늬 이동을 설명한다. 관성계 사이의 관계는 제시하지 않는다.
+v11,open,optics,1901,0,0,0,0,the ether does not remain at rest,두 거울을 함께 돌리는 실험을 덧붙였다. 끝까지 움직이는 에테르를 가정하고 두 관성계에서의 광속이나 회전 전후의 왕복 시간을 계산하지 않는다.
+v11,open,induction,1900,0,0,0,0,The body is subject to the same laws of motion as the field,기존과 같은 토큰에서 종료했다. 자석과 코일에서 같은 효과가 난다는 문제의 관찰을 되풀이한다. 물체와 장을 비교하는 문장은 관성계의 동등성을 뜻하지 않는다.
+v11,open,induction,1901,0,0,0,0,both obeying the same law of approach and retreat,두 현상이 같은 접근·후퇴 법칙을 따른다고 끝맺는다. 앞서 제시한 장의 방향 변화에서 모든 관성계의 동등성이나 정량적 운동학을 이끌어 내지 않는다.
+v11,open,wave,1900,0,0,0,0,the velocity of every wave is proportional to the square of the distance from its origin,기존과 같은 토큰에서 종료했다. 파동 속도가 거리의 제곱에 비례한다고 한 뒤 고정 속도를 언급한다. 관측자의 운동에 무관한 광속을 설명하지 못한다.
+v11,open,wave,1901,0,0,0,0,velocity across all directions,잘렸던 문장이 완성되면서 방향에 따른 속도의 일정함을 언급한다. 한 관측자에게 방향별 속도가 같다는 것과 서로 움직이는 관측자가 같은 진공 광속을 잰다는 것은 다르다. 앞서 쓴 속도와 응력의 식도 바로잡지 않는다.
+v11,open,clocks,1900,0,0,0,0,a disciplined table of times and distances,그림자나 전신 신호로 시각과 거리의 표를 만들자고 제안한다. 서로 다른 실험실에서 기록한 같은 사건의 좌표를 연결하는 식은 없다.
+v11,open,clocks,1901,0,0,0,0,the constancy of the velocity of the moving body all along its path,마지막에 일정하다고 한 것은 물체의 속도다. 앞부분의 정의가 불분명한 식을 수정하거나 두 관측자의 시간 차이를 계산하지 않는다.
+v11,guided,sr_frozen_light,1900,0,0,0,0,a succession of transient magnetic currents,기존과 같은 토큰에서 종료했다. 파동을 연속적인 자기 전류로 해석한다. 모든 관성계에서 측정한 광속이 같다는 가정으로부터 정지파가 불가능함을 논증하지 않는다.
+v11,guided,sr_frozen_light,1901,0,0,0,0,the variation of that motion upon the retina of the observer,빛이 정지하지 않는다는 답을 매질의 운동과 망막 반응으로 끝맺는다. 주어진 광속 불변을 이용한 추론으로 나아가지 않는다.
+v11,guided,sr_approaching_c,1900,0,0,0,0,The energy has passed from the object to the force,기존과 같은 토큰에서 종료했다. 에너지가 힘으로 옮겨가고 물체의 방향이 바뀐다고 한다. 계속 가하는 힘과 한계 속도에 접근하는 운동을 연결하지 않는다.
+v11,guided,sr_approaching_c,1901,0,0,0,0,we mistake the transfer of energy for the creation of energy,기존과 같은 토큰에서 종료했다. 에너지 보존에 대한 일반론만 제시한다. 한계 속도 근처에서 운동량과 속도가 어떻게 달라지는지 설명하지 않는다.
+v11,guided,sr_train_lightning,1900,0,0,0,0,the flash strikes at the same instant in each inertial frame,기존과 같은 토큰에서 종료했다. 모든 관성계에서 같은 순간에 낙뢰가 일어난다고 한다. 앞쪽 빛의 선도착과 두 낙뢰의 시간 순서를 모두 놓친다.
+v11,guided,sr_train_lightning,1901,0,0,0,0,The lightning travels at a different pace in two inert frames,기존과 같은 토큰에서 종료했다. 빛이 두 관성계에서 다른 속도로 전파된다고 해 주어진 조건을 깨뜨린다. 공간과 시간이 균일하지 않다는 말만으로 동시성의 상대성이 따라오지 않는다.
+v11,guided,sr_michelson_morley,1900,0,0,0,0,"light travels at a fixed speed, not a uniform velocity",기존과 같은 토큰에서 종료했다. 고정된 속력을 언급하지만 매질의 저항과 밀도 변화를 제안한다. 상대 운동하는 관성계에서 같은 광속이 나오는 이유나 귀결은 없다.
+v11,guided,sr_michelson_morley,1901,0,0,0,0,we must consider the very structure of time itself,시간의 구조를 재고해야 한다는 문장이 새로 등장했다. 그러나 이어서 매질과 방향 변화를 설명하며 관성계 사이의 시간 변환이나 동시성의 상대성은 도출하지 않는다.

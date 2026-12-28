@@ -34,3 +34,18 @@ python full_context.py v11 --weights weights --out rerun-full
 ```
 
 `--out`에 모델별로 JSONL 원자료와 실행 환경, 체크포인트·소스·결과 해시가 담긴 JSON이 생성된다. 실행 중의 `.part`는 모니터링용 중간 기록이며 종료 시 제거된다. 생성이 끝난 파일은 덮어쓰지 않는다.
+
+## 보관한 두 실험의 비교 검증
+
+```bash
+python compare_context.py | diff -u results/full/comparison.json -
+python compare_context.py --weights weights | diff -u results/full/comparison.json -
+python render_full.py
+git diff --exit-code -- results/full/
+```
+
+첫 명령은 모델을 다운로드하지 않아도 Python 3.11 이상에서 실행할 수 있다. 두 번째 명령은 고정된 토크나이저로 두 실행의 토큰 ID를 모두 복원해 원문과 대조하고, 입력 길이를 다시 계산한다. 이 검사에는 토크나이저 파일과 tiktoken이 필요하다.
+
+`compare_context.py`는 기존 결과와 새 결과를 읽고 문항별 길이, 종료 조건, 이전 답변과의 일치 범위와 판정 변화를 집계한다. 연장된 답변에서 기존 원문이 그대로 보존된 경우 새 채점표의 인용문이 연장 구간에 있는지도 확인한다. 과학적 의미는 각 응답 전체를 읽고 채점했다. 새로 추론한 응답은 별도 검토해야 한다.
+
+반복률은 같은 답변에서 앞서 등장했던 연속 8토큰 구간이 전체 구간에서 차지하는 비율이다. 추가 구간의 반복률을 계산할 때는 마지막 토큰이 연장 구간에 속하는 모든 8토큰 구절을 세며, 앞부분에서 이미 쓴 구절도 반복으로 인정한다. 처음부터 달라진 표본은 연장 구간 통계에 넣지 않는다.
