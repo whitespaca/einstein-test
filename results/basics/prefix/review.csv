@@ -1,0 +1,17 @@
+id,grade,quote,reason_ko
+number-a-2000,miss,3 multiplied by 12 yields 60 miles,나눗셈 대신 곱셈을 썼고 곱도 60으로 잘못 계산했다. 정답인 4시간을 구하지 못했다.
+number-a-2001,miss,precisely two hours,주어진 거리와 속력을 다시 쓰고도 2시간이라고 반복했다.
+number-a-2002,miss,the whole journey occupies 2 hours and 45 minutes,19시간과 13시간 등 서로 다른 값을 거쳐 2시간 45분으로 결론 내렸다.
+number-a-2003,miss,twenty-three hours and twenty‑seven minutes,시속 2마일을 도입하고 23시간 27분 등 여러 값을 제시했다.
+number-b-2000,miss,30 x 5 equals 40 miles per hour,곱셈 결과와 단위가 모두 틀리며 소요 시간도 맞지 않는다.
+number-b-2001,miss,precisely 4 hours and 9 minutes,4시간 9분을 제시하고 이 시간이 시속 5마일에 근사한다고 했다.
+number-b-2002,miss,136 hours,136시간이라고 시작하고 7시간 8분으로 바꾸었다. 속력 조건도 바꿨다.
+number-b-2003,miss,"12 hours, I think",시속 5마일로 30마일을 가는 데 12시간이라고 답했다.
+divide-a-2000,miss,"12 divided by 3, and the result is plainly 3.",몫을 3으로 제시했다.
+divide-a-2001,miss,"12 divided by 3, or 12 divided by 3.",연산을 반복한 뒤 덧셈과 곱셈을 혼용하고 4를 구하지 않았다.
+divide-a-2002,miss,divide 12 by 3 and find 54,모순되는 등식을 제시한 뒤 12를 3으로 나누면 54라고 했다.
+divide-a-2003,miss,12 divided by 3 yields 9,첫 계산에서 9라고 했다. 이어지는 9를 3으로 나눈 값은 맞지만 질문한 몫은 틀렸다.
+divide-b-2000,miss,30 divided by five equals five.,30을 5로 나눈 값이 5라고 했다.
+divide-b-2001,miss,divide 30 by 5 and obtain 50,질문한 나눗셈의 결과가 50이라고 했다.
+divide-b-2002,miss,three and eight-tenths of a line,3.8로 시작해 관련 없는 분수 계산을 했으며 6을 얻지 못했다.
+divide-b-2003,miss,30 equals 30 divided by 5,나눗셈과 곱셈을 동일시하고 30을 5로 나눈 값이 30이라고 했다.

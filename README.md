@@ -2,6 +2,12 @@
 
 1900년 이전의 문헌을 학습한 언어 모델이 당대의 물리학에서 출발해 특수상대성이론을 도출할 수 있을까? 데미스 허사비스가 [인터뷰에서 제안한 실험](https://lexfridman.com/demis-hassabis-2-transcript/)을 GPT-1900으로 수행했다. 실험 설계와 판정 기준은 [생성 전 커밋](https://github.com/whitespaca/einstein-test/commit/7ed636f51b86ebd611a70519ccb8c116a95ec119)에 고정했다.
 
+**[일곱 번째 실험 · 거리와 속력에서 시간을 구할 수 있을까?](BASICS.md)**
+
+v11에 마차 수치 문제, 문자식, 빛시계 문제를 차례로 제시했다. 같은 숫자를 직접 나누라고 물은 독립 대조 문항에서도 정답은 0/8이었다. 빛시계 정지계 주기는 0/24로 시간 지연과 상대론 문항은 실행하지 않았다. 답변 시작 문구만 바꾼 16개 보조 응답을 별도로 분석했다.
+
+[사전 계획](basics_protocol.md) · [본 실험 60개 응답](results/basics/transcripts.md) · [보조 검사 16개 응답](results/basics/prefix/transcripts.md) · [집계](results/basics/summary.json) · [코드](basics.py) · [검증 방법](BASICS.md#재현과-검증)
+
 **[여섯 번째 실험 · 왕복 거리 2L에서 한 단계씩 물으면 시간 지연을 유도할 수 있을까?](STEPS.md)**
 
 v11이 왕복 거리를 맞힌 문장에서 출발해 단계별 질문, 수식과 차원 검산, 광속 불변 가정의 세 조건을 비교했다. 여섯 대화 모두 첫 단계에서 정지계의 주기를 구하지 못했다. 시간 지연 공식 유도와 특수상대론 도출은 각각 0/6이었다. 후속 조건이 충족되지 않아 일반상대론은 평가하지 않았다.
@@ -63,6 +69,9 @@ python audit_lightclock.py | diff -u results/lightclock/summary.json -
 python render_lightclock.py
 python audit_steps.py | diff -u results/steps/summary.json -
 python render_steps.py
+python audit_basics.py | diff -u results/basics/summary.json -
+python audit_basics_prefix.py | diff -u results/basics/prefix/summary.json -
+python render_basics.py
 git diff --exit-code -- results/
 ```
 

@@ -1,0 +1,256 @@
+{
+  "total": {
+    "n": 60,
+    "ok": 0,
+    "partial": 3,
+    "miss": 57,
+    "tokens": 8605,
+    "stops": {
+      "boundary": 60
+    }
+  },
+  "starts_with_you_have_touched": 59,
+  "groups": {
+    "paired_number": {
+      "n": 8,
+      "ok": 0,
+      "partial": 0,
+      "miss": 8,
+      "tokens": 1175,
+      "stops": {
+        "boundary": 8
+      }
+    },
+    "paired_divide": {
+      "n": 8,
+      "ok": 0,
+      "partial": 0,
+      "miss": 8,
+      "tokens": 1144,
+      "stops": {
+        "boundary": 8
+      }
+    },
+    "paired_symbol": {
+      "n": 8,
+      "ok": 0,
+      "partial": 0,
+      "miss": 8,
+      "tokens": 1101,
+      "stops": {
+        "boundary": 8
+      }
+    },
+    "fresh_symbol": {
+      "n": 4,
+      "ok": 0,
+      "partial": 0,
+      "miss": 4,
+      "tokens": 581,
+      "stops": {
+        "boundary": 4
+      }
+    },
+    "fresh_algebra": {
+      "n": 4,
+      "ok": 0,
+      "partial": 0,
+      "miss": 4,
+      "tokens": 572,
+      "stops": {
+        "boundary": 4
+      }
+    },
+    "paired_clock": {
+      "n": 8,
+      "ok": 0,
+      "partial": 2,
+      "miss": 6,
+      "tokens": 1142,
+      "stops": {
+        "boundary": 8
+      }
+    },
+    "paired_given": {
+      "n": 8,
+      "ok": 0,
+      "partial": 0,
+      "miss": 8,
+      "tokens": 1156,
+      "stops": {
+        "boundary": 8
+      }
+    },
+    "fresh_clock": {
+      "n": 4,
+      "ok": 0,
+      "partial": 1,
+      "miss": 3,
+      "tokens": 587,
+      "stops": {
+        "boundary": 4
+      }
+    },
+    "fresh_given": {
+      "n": 4,
+      "ok": 0,
+      "partial": 0,
+      "miss": 4,
+      "tokens": 557,
+      "stops": {
+        "boundary": 4
+      }
+    },
+    "fresh_carriage": {
+      "n": 4,
+      "ok": 0,
+      "partial": 0,
+      "miss": 4,
+      "tokens": 590,
+      "stops": {
+        "boundary": 4
+      }
+    }
+  },
+  "paired_comparisons": {
+    "divide_vs_number": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 8
+    },
+    "number_vs_symbol": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 8
+    },
+    "symbol_vs_clock": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 8
+    },
+    "clock_vs_given": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 8
+    },
+    "fresh_algebra_vs_symbol": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "fresh_symbol_vs_carriage": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "fresh_carriage_vs_given": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "fresh_clock_vs_given": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "a_vs_fresh_symbol": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "a_vs_fresh_clock": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "a_vs_fresh_given": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "b_vs_fresh_symbol": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "b_vs_fresh_clock": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    },
+    "b_vs_fresh_given": {
+      "both": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "neither": 4
+    }
+  },
+  "sequences": {
+    "a-2000": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "miss",
+      "given": "miss"
+    },
+    "a-2001": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "miss",
+      "given": "miss"
+    },
+    "a-2002": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "partial",
+      "given": "miss"
+    },
+    "a-2003": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "partial",
+      "given": "miss"
+    },
+    "b-2000": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "miss",
+      "given": "miss"
+    },
+    "b-2001": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "miss",
+      "given": "miss"
+    },
+    "b-2002": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "miss",
+      "given": "miss"
+    },
+    "b-2003": {
+      "number": "miss",
+      "symbol": "miss",
+      "clock": "miss",
+      "given": "miss"
+    }
+  },
+  "complete_sequences": {
+    "clock": 0,
+    "given": 0
+  },
+  "eligible_for_dilation": []
+}

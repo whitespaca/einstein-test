@@ -1,0 +1,28 @@
+{
+  "prefix": "The answer is",
+  "responses": 16,
+  "groups": {
+    "divide": {
+      "n": 8,
+      "ok": 0,
+      "partial": 0,
+      "miss": 8,
+      "changes": {
+        "miss_to_miss": 8
+      }
+    },
+    "number": {
+      "n": 8,
+      "ok": 0,
+      "partial": 0,
+      "miss": 8,
+      "changes": {
+        "miss_to_miss": 8
+      }
+    }
+  },
+  "generated_tokens": 2227,
+  "stops": {
+    "boundary": 16
+  }
+}
