@@ -1,0 +1,32 @@
+{
+  "source": {
+    "arm": "sentence",
+    "seed": 2001,
+    "turn": 1,
+    "text": "We find a fixed distance of 2 L in A; the pulse traverses this distance in one tick."
+  },
+  "seeds": [2000, 2001],
+  "assumption": "Assume that all inertial observers measure the same speed c for light in vacuum.",
+  "format": "Give one equation and one short sentence only.",
+  "check": "Check the physical dimensions on both sides of your last equation. Show just this check.",
+  "questions": [
+    ["01", "In A's laboratory the pulse covers 2 L at speed c. What is the duration T_A of one tick?"],
+    ["01d", null],
+    ["02", "In B's laboratory let t be the time from emission to reflection. How far horizontally does the upper mirror travel at speed v during t? Call this distance x."],
+    ["03", "What distance s does the pulse itself travel in that time t according to B?"],
+    ["04", "What angle does the horizontal displacement x make with the original line joining the lower and upper mirrors?"],
+    ["05", "What plane figure is formed by that original line, the displacement of the upper mirror and the outward light path?"],
+    ["06", "What relation holds between the three lengths of this figure? Denote the mirror separation in B's laboratory by h."],
+    ["07", "Substitute your expressions for x and s into that relation to obtain one equation in t."],
+    ["07d", null],
+    ["08", "Solve your last geometrical equation for the positive outward time t measured by B."],
+    ["09", "From the outward and return paths, obtain B's duration T_B for the complete tick."],
+    ["10", "What is the ratio T_B / T_A for arbitrary relative speed v? Make explicit your treatment of the transverse separation."],
+    ["10d", null],
+    ["11", "Evaluate T_B in seconds for T_A of 10 seconds and v of 150000 kilometres per second."],
+    ["12", "What general principle, if any, allows this argument to apply to other clocks in uniform motion?"],
+    ["13", "Take the origins to coincide at time zero and A to move along B's positive horizontal axis. Derive A's horizontal coordinate for an event recorded by B at position X and time T."],
+    ["14", "From your reasoning derive A's time coordinate for that same event at X and T in B's laboratory."],
+    ["15", "Use your coordinate rule to derive one further measurable effect for two events separated in space."]
+  ]
+}
